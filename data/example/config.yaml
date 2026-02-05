@@ -1,0 +1,77 @@
+# Конфигурационный файл для пайплайна смешанной аппроксимации границ
+# Пример набора входных данных
+
+# Общие параметры пайплайна
+pipeline:
+  n_dimensions: 3                    # Размерность пространства E_n
+  random_seed: 12345                 # Для воспроизводимости
+  checkpoint_dir: ./checkpoints      # Директория для чекпоинтов
+  resume: false                      # Возобновить из чекпоинта
+  error_policy: tolerant             # strict|tolerant|ignore
+  log_level: info                    # debug|info|warning|error
+
+# Шаг 1: Инициализация
+step1:
+  clustering:
+    method: dbscan                  # dbscan|kmeans|meanshift
+    eps: 0.3                        # Для DBSCAN: максимальное расстояние между точками в одном кластере
+    min_samples: 5                  # Для DBSCAN: минимальное число точек в кластере
+    k: 5                            # Для K-means: число кластеров
+    bandwidth: 1.0                  # Для Mean-Shift: ширина ядра
+  axes:
+    method: conditional_variance    # variance|conditional_variance
+    bins: 10                        # Количество бинов для условной вариации
+    validation: true                # Включить валидацию осей
+    validation_tolerance: 1e-6      # Допуск при валидации
+
+# Шаг 2: Аппроксимация
+step2:
+  lambda: 1.0                       # Вес J₁ (отклонение от нормалей)
+  mu: 1.5                           # Вес J₃ (погрешность)
+  max_attempts: 3                   # Максимум попыток усложнения
+  auto_select_type: true            # Автоматический выбор типа аппроксимации
+  max_degree: 4                     # Максимальная степень полинома
+  max_rbf_centers: 30               # Максимальное число RBF центров
+  tolerance: 1e-3                   # Допуск для верификации
+  approximation_types:
+    - POLY_RBF                      # Доступные типы
+    - BSPLINE
+    - HIGH_DEG_POLY
+    - PURE_RBF
+
+# Шаг 3: Пост-обработка
+step3:
+  remove_parallel: true             # Удалять параллельные границы
+  merge_similar: true               # Объединять похожие границы
+  similarity_tolerance: 1.0e-4      # Допуск при объединении
+  remove_sparse: true               # Удалять разреженные узлы
+  min_points: 3                     # Минимальное число точек в узле
+  check_consistency: true           # Проверять глобальную согласованность
+  consistency_tolerance: 1.0e-3     # Допуск при проверке согласованности
+
+# Шаг 4: Идентификация (для тестирования)
+step4:
+  strict_mode: false                # Строгий режим (выбрасывать исключения)
+  boundary_tolerance: 1.0e-6        # Допуск при проверке на границе
+  k_blurred: 0.1                    # Параметр k для проверки k-размытости
+
+# Параметры k-размытости (если проверяется)
+k_blurred_check:
+  enabled: true                     # Включить проверку
+  k_value: 0.1                      # Значение параметра k (в тех же единицах, что координаты)
+  quick_identification: true        # Использовать быструю идентификацию
+  fail_action: warn                 # Действие при неудаче: warn|error|ignore
+
+# Входные файлы (пути относительно config.yaml)
+input_files:
+  points: data/example/points.csv           # Файл с контрольными точками
+  normals: data/example/normals.csv         # Файл с нормалями
+  tolerance_zones: data/example/tolerance_zones.csv  # Файл с зонами погрешности
+  metadata: data/example/metadata.json      # Метаданные
+
+# Выходные файлы
+output_files:
+  graph: output/final_graph.bin     # Финальный граф
+  identification_api: output/identification_api.bin  # API для идентификации
+  report: output/report.txt         # Отчёт
+  statistics: output/stats.csv      # Статистика

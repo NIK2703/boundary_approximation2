@@ -1,0 +1,64 @@
+pipeline:
+  n_dimensions: 3
+  random_seed: 12345
+  checkpoint_dir: ./checkpoints
+  resume: false
+  error_policy: tolerant
+  log_level: info
+
+step1:
+  clustering:
+    method: dbscan
+    eps: 0.3
+    min_samples: 5
+    k: 5
+    bandwidth: 1.0
+  axes:
+    method: conditional_variance
+    bins: 10
+    validation: true
+    validation_tolerance: 1e-6
+
+step2:
+  lambda: 1.0
+  mu: 1.5
+  max_attempts: 3
+  auto_select_type: true
+  max_degree: 4
+  max_rbf_centers: 30
+  tolerance: 1e-3
+  approximation_types:
+    - POLY_RBF
+    - BSPLINE
+
+step3:
+  remove_parallel: true
+  merge_similar: true
+  similarity_tolerance: 1.0e-4
+  remove_sparse: true
+  min_points: 3
+  check_consistency: true
+  consistency_tolerance: 1.0e-3
+
+step4:
+  strict_mode: false
+  boundary_tolerance: 1.0e-6
+  k_blurred: 0.1
+
+k_blurred_check:
+  enabled: true
+  k_value: 0.1
+  quick_identification: true
+  fail_action: warn
+
+input_files:
+  points: tests/data/points_small.csv
+  normals: tests/data/normals_small.csv
+  tolerance_zones: tests/data/tolerance_zones_small.csv
+  metadata: tests/data/metadata_small.json
+
+output_files:
+  graph: output/final_graph.bin
+  identification_api: output/identification_api.bin
+  report: output/report.txt
+  statistics: output/stats.csv

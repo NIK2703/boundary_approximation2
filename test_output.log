@@ -1,0 +1,621 @@
+Running Data Loader Tests...
+[==========] Running 54 tests from 8 test suites.
+[----------] Global test environment set-up.
+[----------] 7 tests from ConfigParserTest
+[ RUN      ] ConfigParserTest.ParseValidConfig
+[2026-02-05 18:07:21.616] [DEBUG] Parsing configuration from: tests/data/valid_config.yaml
+[2026-02-05 18:07:21.616] [DEBUG] Creating config structure...
+[2026-02-05 18:07:21.616] [DEBUG] Parsing pipeline section...
+[2026-02-05 18:07:21.616] [DEBUG] Pipeline config: n_dimensions=3, error_policy=tolerant, log_level=info
+[2026-02-05 18:07:21.616] [DEBUG] Parsing step1 section...
+[2026-02-05 18:07:21.616] [DEBUG] Step1: clustering_method=dbscan, dbscan_eps=0.300000, axes_method=conditional_variance, axes_bins=10
+[2026-02-05 18:07:21.616] [DEBUG] Parsing step2 section...
+[2026-02-05 18:07:21.616] [DEBUG] Step2: lambda=1.000000, mu=1.500000, max_degree=4, tolerance=0.001000
+[2026-02-05 18:07:21.616] [DEBUG] Parsing step3 section...
+[2026-02-05 18:07:21.616] [DEBUG] Step3: min_points=3, remove_parallel=true, merge_similar=true, remove_sparse=true
+[2026-02-05 18:07:21.616] [DEBUG] Parsing step4 section...
+[2026-02-05 18:07:21.616] [DEBUG] Step4: strict_mode=false, boundary_tolerance=0.000001, k_blurred=0.100000
+[2026-02-05 18:07:21.616] [DEBUG] Parsing input_files section...
+[2026-02-05 18:07:21.616] [DEBUG] Input files: points=tests/data/points_small.csv, normals=tests/data/normals_small.csv, tolerance_zones=tests/data/tolerance_zones_small.csv, metadata=tests/data/metadata_small.json
+[2026-02-05 18:07:21.616] [DEBUG] Parsing output_files section...
+[2026-02-05 18:07:21.616] [DEBUG] Output files: graph=output/final_graph.bin, identification_api=output/identification_api.bin
+[2026-02-05 18:07:21.616] [DEBUG] Validating config...
+[2026-02-05 18:07:21.616] [DEBUG] Configuration validation passed
+[2026-02-05 18:07:21.616] [INFO] Configuration parsed successfully
+[       OK ] ConfigParserTest.ParseValidConfig (0 ms)
+[ RUN      ] ConfigParserTest.MissingRequiredField
+[2026-02-05 18:07:21.617] [DEBUG] Parsing configuration from: tests/data/temp_missing_field.yaml
+[2026-02-05 18:07:21.617] [DEBUG] Creating config structure...
+[2026-02-05 18:07:21.617] [DEBUG] Parsing pipeline section...
+[2026-02-05 18:07:21.617] [DEBUG] Pipeline config: n_dimensions=3, error_policy=tolerant, log_level=info
+[2026-02-05 18:07:21.617] [DEBUG] Parsing step1 section...
+[       OK ] ConfigParserTest.MissingRequiredField (0 ms)
+[ RUN      ] ConfigParserTest.InvalidDataType
+[2026-02-05 18:07:21.617] [DEBUG] Parsing configuration from: tests/data/temp_invalid_type.yaml
+[2026-02-05 18:07:21.617] [DEBUG] Creating config structure...
+[2026-02-05 18:07:21.617] [DEBUG] Parsing pipeline section...
+[       OK ] ConfigParserTest.InvalidDataType (0 ms)
+[ RUN      ] ConfigParserTest.InvalidValue
+[2026-02-05 18:07:21.617] [DEBUG] Parsing configuration from: tests/data/temp_invalid_value.yaml
+[2026-02-05 18:07:21.617] [DEBUG] Creating config structure...
+[2026-02-05 18:07:21.617] [DEBUG] Parsing pipeline section...
+[2026-02-05 18:07:21.617] [DEBUG] Pipeline config: n_dimensions=0, error_policy=tolerant, log_level=info
+[       OK ] ConfigParserTest.InvalidValue (0 ms)
+[ RUN      ] ConfigParserTest.InvalidClusteringMethod
+[2026-02-05 18:07:21.618] [DEBUG] Parsing configuration from: tests/data/temp_invalid_method.yaml
+[2026-02-05 18:07:21.618] [DEBUG] Creating config structure...
+[2026-02-05 18:07:21.618] [DEBUG] Parsing pipeline section...
+[2026-02-05 18:07:21.618] [DEBUG] Pipeline config: n_dimensions=3, error_policy=tolerant, log_level=info
+[2026-02-05 18:07:21.618] [DEBUG] Parsing step1 section...
+[2026-02-05 18:07:21.618] [DEBUG] Step1: clustering_method=unknown, dbscan_eps=0.300000, axes_method=conditional_variance, axes_bins=10
+[       OK ] ConfigParserTest.InvalidClusteringMethod (0 ms)
+[ RUN      ] ConfigParserTest.StringToEnumConversion
+[       OK ] ConfigParserTest.StringToEnumConversion (0 ms)
+[ RUN      ] ConfigParserTest.ParseStringList
+[       OK ] ConfigParserTest.ParseStringList (0 ms)
+[----------] 7 tests from ConfigParserTest (2 ms total)
+
+[----------] 10 tests from CsvParserTest
+[ RUN      ] CsvParserTest.ParseValidCsv
+[2026-02-05 18:07:21.618] [DEBUG] Loaded CSV file: tests/data/points_small.csv (9 rows, 6 columns)
+[       OK ] CsvParserTest.ParseValidCsv (0 ms)
+[ RUN      ] CsvParserTest.ColumnIndex
+[2026-02-05 18:07:21.618] [DEBUG] Loaded CSV file: tests/data/points_small.csv (9 rows, 6 columns)
+[       OK ] CsvParserTest.ColumnIndex (0 ms)
+[ RUN      ] CsvParserTest.ReadColumn
+[2026-02-05 18:07:21.618] [DEBUG] Loaded CSV file: tests/data/points_small.csv (9 rows, 6 columns)
+[       OK ] CsvParserTest.ReadColumn (0 ms)
+[ RUN      ] CsvParserTest.ConvertString
+[       OK ] CsvParserTest.ConvertString (0 ms)
+[ RUN      ] CsvParserTest.QuotedFields
+[2026-02-05 18:07:21.618] [DEBUG] Loaded CSV file: tests/data/temp_quotes.csv (3 rows, 3 columns)
+[       OK ] CsvParserTest.QuotedFields (0 ms)
+[ RUN      ] CsvParserTest.NoHeader
+[2026-02-05 18:07:21.619] [DEBUG] Loaded CSV file: tests/data/temp_no_header.csv (2 rows, 0 columns)
+[       OK ] CsvParserTest.NoHeader (0 ms)
+[ RUN      ] CsvParserTest.EmptyLinesAndComments
+[2026-02-05 18:07:21.619] [DEBUG] Loaded CSV file: tests/data/temp_comments.csv (3 rows, 2 columns)
+[       OK ] CsvParserTest.EmptyLinesAndComments (0 ms)
+[ RUN      ] CsvParserTest.ParseErrors
+[2026-02-05 18:07:21.619] [DEBUG] Loaded CSV file: tests/data/temp_bad_format.csv (3 rows, 2 columns)
+[       OK ] CsvParserTest.ParseErrors (0 ms)
+[ RUN      ] CsvParserTest.CustomDelimiter
+[2026-02-05 18:07:21.619] [DEBUG] Loaded CSV file: tests/data/temp_semicolon.csv (2 rows, 3 columns)
+[       OK ] CsvParserTest.CustomDelimiter (0 ms)
+[ RUN      ] CsvParserTest.TrimWhitespace
+[2026-02-05 18:07:21.619] [DEBUG] Loaded CSV file: tests/data/temp_whitespace.csv (1 rows, 3 columns)
+[       OK ] CsvParserTest.TrimWhitespace (0 ms)
+[----------] 10 tests from CsvParserTest (0 ms total)
+
+[----------] 15 tests from DataValidatorTest
+[ RUN      ] DataValidatorTest.ValidData
+[2026-02-05 18:07:21.619] [DEBUG] === Starting validation ===
+[2026-02-05 18:07:21.619] [DEBUG] validate_config: returned 0 issues
+[2026-02-05 18:07:21.619] [DEBUG] validate_points: n_points=6, n_dimensions=3, config.n_dimensions=3
+[2026-02-05 18:07:21.619] [DEBUG] validate_points: returned 0 issues
+[2026-02-05 18:07:21.619] [DEBUG] validate_tolerance_zones: zones count=0
+[2026-02-05 18:07:21.619] [DEBUG] validate_tolerance_zones: no zones, returning
+[2026-02-05 18:07:21.619] [DEBUG] validate_tolerance_zones: returned 0 issues
+[2026-02-05 18:07:21.619] [DEBUG] validate_cross_references: returned 0 issues
+[2026-02-05 18:07:21.619] [DEBUG] Validation summary: 0 errors, 0 warnings
+[2026-02-05 18:07:21.619] [DEBUG] === Validation finished ===
+[       OK ] DataValidatorTest.ValidData (0 ms)
+[ RUN      ] DataValidatorTest.NaNInCoordinates
+[2026-02-05 18:07:21.619] [DEBUG] validate_points: n_points=1, n_dimensions=3, config.n_dimensions=3
+[       OK ] DataValidatorTest.NaNInCoordinates (0 ms)
+[ RUN      ] DataValidatorTest.InfiniteCoordinates
+[2026-02-05 18:07:21.619] [DEBUG] validate_points: n_points=1, n_dimensions=3, config.n_dimensions=3
+[       OK ] DataValidatorTest.InfiniteCoordinates (0 ms)
+[ RUN      ] DataValidatorTest.DuplicatePointIds
+[2026-02-05 18:07:21.619] [DEBUG] validate_points: n_points=2, n_dimensions=3, config.n_dimensions=3
+[       OK ] DataValidatorTest.DuplicatePointIds (0 ms)
+[ RUN      ] DataValidatorTest.NegativeWeight
+[2026-02-05 18:07:21.619] [DEBUG] validate_points: n_points=1, n_dimensions=3, config.n_dimensions=3
+[       OK ] DataValidatorTest.NegativeWeight (0 ms)
+[ RUN      ] DataValidatorTest.SmallCluster
+[2026-02-05 18:07:21.619] [DEBUG] validate_points: n_points=2, n_dimensions=3, config.n_dimensions=3
+[       OK ] DataValidatorTest.SmallCluster (0 ms)
+[ RUN      ] DataValidatorTest.NonNormalizedNormal
+[2026-02-05 18:07:21.619] [DEBUG] validate_normals: normals.n_points=1, points.n_points=0, normals.n_dimensions=3
+[2026-02-05 18:07:21.619] [DEBUG] validate_normals: Normals count mismatch - Points: 0, normals: 1
+[       OK ] DataValidatorTest.NonNormalizedNormal (0 ms)
+[ RUN      ] DataValidatorTest.ZeroNormal
+[2026-02-05 18:07:21.619] [DEBUG] validate_normals: normals.n_points=1, points.n_points=0, normals.n_dimensions=3
+[2026-02-05 18:07:21.619] [DEBUG] validate_normals: Normals count mismatch - Points: 0, normals: 1
+[       OK ] DataValidatorTest.ZeroNormal (0 ms)
+[ RUN      ] DataValidatorTest.NormalsCountMismatch
+[2026-02-05 18:07:21.619] [DEBUG] validate_normals: normals.n_points=10, points.n_points=0, normals.n_dimensions=3
+[2026-02-05 18:07:21.619] [DEBUG] validate_normals: Normals count mismatch - Points: 0, normals: 10
+[       OK ] DataValidatorTest.NormalsCountMismatch (0 ms)
+[ RUN      ] DataValidatorTest.NegativeRadius
+[2026-02-05 18:07:21.619] [DEBUG] validate_tolerance_zones: zones count=1
+[       OK ] DataValidatorTest.NegativeRadius (0 ms)
+[ RUN      ] DataValidatorTest.NonExistentCluster
+[2026-02-05 18:07:21.619] [DEBUG] validate_tolerance_zones: zones count=1
+[       OK ] DataValidatorTest.NonExistentCluster (0 ms)
+[ RUN      ] DataValidatorTest.DuplicateBoundaryId
+[2026-02-05 18:07:21.619] [DEBUG] validate_tolerance_zones: zones count=2
+[       OK ] DataValidatorTest.DuplicateBoundaryId (0 ms)
+[ RUN      ] DataValidatorTest.IsNormalized
+[       OK ] DataValidatorTest.IsNormalized (0 ms)
+[ RUN      ] DataValidatorTest.ValidatePoints
+/croot/yaml-cpp-split_1714510678659/work/test/gtest-1.11.0/googletest/src/gtest.cc:2506: Failure
+Failed
+All tests in the same test suite must use the same test fixture
+class, so mixing TEST_F and TEST in the same test suite is
+illegal.  In test suite DataValidatorTest,
+test ValidData is defined using TEST_F but
+test ValidatePoints is defined using TEST.  You probably
+want to change the TEST to TEST_F or move it to another test
+case.
+[  FAILED  ] DataValidatorTest.ValidatePoints (0 ms)
+[ RUN      ] DataValidatorTest.ValidatePointsWithErrors
+/croot/yaml-cpp-split_1714510678659/work/test/gtest-1.11.0/googletest/src/gtest.cc:2506: Failure
+Failed
+All tests in the same test suite must use the same test fixture
+class, so mixing TEST_F and TEST in the same test suite is
+illegal.  In test suite DataValidatorTest,
+test ValidData is defined using TEST_F but
+test ValidatePointsWithErrors is defined using TEST.  You probably
+want to change the TEST to TEST_F or move it to another test
+case.
+[  FAILED  ] DataValidatorTest.ValidatePointsWithErrors (0 ms)
+[----------] 15 tests from DataValidatorTest (0 ms total)
+
+[----------] 8 tests from InputDataLoaderTest
+[ RUN      ] InputDataLoaderTest.LoadValidData
+[2026-02-05 18:07:21.619] [INFO] Starting data loading from: tests/data/valid_config.yaml
+[2026-02-05 18:07:21.619] [DEBUG] Loading configuration...
+[2026-02-05 18:07:21.619] [DEBUG] Parsing configuration from: tests/data/valid_config.yaml
+[2026-02-05 18:07:21.619] [DEBUG] Creating config structure...
+[2026-02-05 18:07:21.619] [DEBUG] Parsing pipeline section...
+[2026-02-05 18:07:21.619] [DEBUG] Pipeline config: n_dimensions=3, error_policy=tolerant, log_level=info
+[2026-02-05 18:07:21.619] [DEBUG] Parsing step1 section...
+[2026-02-05 18:07:21.619] [DEBUG] Step1: clustering_method=dbscan, dbscan_eps=0.300000, axes_method=conditional_variance, axes_bins=10
+[2026-02-05 18:07:21.619] [DEBUG] Parsing step2 section...
+[2026-02-05 18:07:21.619] [DEBUG] Step2: lambda=1.000000, mu=1.500000, max_degree=4, tolerance=0.001000
+[2026-02-05 18:07:21.619] [DEBUG] Parsing step3 section...
+[2026-02-05 18:07:21.619] [DEBUG] Step3: min_points=3, remove_parallel=true, merge_similar=true, remove_sparse=true
+[2026-02-05 18:07:21.619] [DEBUG] Parsing step4 section...
+[2026-02-05 18:07:21.619] [DEBUG] Step4: strict_mode=false, boundary_tolerance=0.000001, k_blurred=0.100000
+[2026-02-05 18:07:21.619] [DEBUG] Parsing input_files section...
+[2026-02-05 18:07:21.619] [DEBUG] Input files: points=tests/data/points_small.csv, normals=tests/data/normals_small.csv, tolerance_zones=tests/data/tolerance_zones_small.csv, metadata=tests/data/metadata_small.json
+[2026-02-05 18:07:21.619] [DEBUG] Parsing output_files section...
+[2026-02-05 18:07:21.619] [DEBUG] Output files: graph=output/final_graph.bin, identification_api=output/identification_api.bin
+[2026-02-05 18:07:21.619] [DEBUG] Validating config...
+[2026-02-05 18:07:21.619] [DEBUG] Configuration validation passed
+[2026-02-05 18:07:21.619] [INFO] Configuration parsed successfully
+[2026-02-05 18:07:21.619] [INFO] Configuration loaded: n_dimensions=3
+[2026-02-05 18:07:21.619] [DEBUG] Loading points...
+[2026-02-05 18:07:21.619] [DEBUG] === Starting load_points() ===
+[2026-02-05 18:07:21.619] [DEBUG] Loading CSV from: tests/data/points_small.csv
+[2026-02-05 18:07:21.620] [DEBUG] Loaded CSV file: tests/data/points_small.csv (9 rows, 6 columns)
+[2026-02-05 18:07:21.620] [DEBUG] CSV loaded, rows: 9, columns: 6
+[2026-02-05 18:07:21.620] [DEBUG] Checking required columns: id, cluster_id
+[2026-02-05 18:07:21.620] [DEBUG] Available coordinate columns (x1..x3)
+[2026-02-05 18:07:21.620] [DEBUG] Config n_dimensions: 3, will load 3 dimensions
+[2026-02-05 18:07:21.620] [DEBUG] Coordinate x1 at column index 1
+[2026-02-05 18:07:21.620] [DEBUG] Coordinate x2 at column index 2
+[2026-02-05 18:07:21.620] [DEBUG] Coordinate x3 at column index 3
+[2026-02-05 18:07:21.620] [DEBUG] Weight column found at index 5
+[2026-02-05 18:07:21.620] [DEBUG] Loaded points: 9 points, 3 dimensions
+[2026-02-05 18:07:21.620] [DEBUG] === Finished load_points() ===
+[2026-02-05 18:07:21.620] [INFO] Loaded 9 points
+[2026-02-05 18:07:21.620] [DEBUG] Loading normals...
+[2026-02-05 18:07:21.620] [DEBUG] Loaded CSV file: tests/data/normals_small.csv (9 rows, 5 columns)
+[2026-02-05 18:07:21.620] [WARN] Auto-normalized normal for point_id=0
+[2026-02-05 18:07:21.620] [WARN] Auto-normalized normal for point_id=1
+[2026-02-05 18:07:21.620] [WARN] Auto-normalized normal for point_id=2
+[2026-02-05 18:07:21.620] [WARN] Auto-normalized normal for point_id=3
+[2026-02-05 18:07:21.620] [WARN] Auto-normalized normal for point_id=4
+[2026-02-05 18:07:21.620] [WARN] Auto-normalized normal for point_id=5
+[2026-02-05 18:07:21.620] [WARN] Auto-normalized normal for point_id=6
+[2026-02-05 18:07:21.620] [WARN] Auto-normalized normal for point_id=7
+[2026-02-05 18:07:21.620] [WARN] Auto-normalized normal for point_id=8
+[2026-02-05 18:07:21.620] [INFO] Loaded normals for 9 points
+[2026-02-05 18:07:21.620] [DEBUG] Loading tolerance zones...
+[2026-02-05 18:07:21.620] [DEBUG] Loaded CSV file: tests/data/tolerance_zones_small.csv (6 rows, 7 columns)
+[2026-02-05 18:07:21.620] [INFO] Loaded 6 tolerance zones
+[2026-02-05 18:07:21.620] [DEBUG] Loading metadata...
+[2026-02-05 18:07:21.620] [DEBUG] Parsing JSON metadata from: tests/data/metadata_small.json
+[2026-02-05 18:07:21.620] [DEBUG] JSON file loaded: tests/data/metadata_small.json
+[2026-02-05 18:07:21.620] [INFO] Metadata parsed: Small test dataset for unit tests
+[2026-02-05 18:07:21.620] [INFO] Metadata loaded: Small test dataset for unit tests
+[2026-02-05 18:07:21.620] [DEBUG] Validating loaded data...
+[2026-02-05 18:07:21.620] [DEBUG] === Starting validation ===
+[2026-02-05 18:07:21.620] [DEBUG] validate_config: returned 0 issues
+[2026-02-05 18:07:21.620] [DEBUG] validate_points: n_points=9, n_dimensions=3, config.n_dimensions=3
+[2026-02-05 18:07:21.620] [DEBUG] validate_points: returned 0 issues
+[2026-02-05 18:07:21.620] [DEBUG] validate_normals: normals.n_points=9, points.n_points=9, normals.n_dimensions=3
+[2026-02-05 18:07:21.620] [DEBUG] validate_normals: returned 0 issues
+[2026-02-05 18:07:21.620] [DEBUG] validate_tolerance_zones: zones count=6
+[2026-02-05 18:07:21.620] [DEBUG] validate_tolerance_zones: returned 0 issues
+[2026-02-05 18:07:21.620] [DEBUG] validate_cross_references: returned 0 issues
+[2026-02-05 18:07:21.620] [DEBUG] Validation summary: 0 errors, 0 warnings
+[2026-02-05 18:07:21.620] [DEBUG] === Validation finished ===
+[2026-02-05 18:07:21.620] [INFO] Validation complete: 0 issues found
+[2026-02-05 18:07:21.620] [INFO] Data loading completed in 0.619117 ms
+[       OK ] InputDataLoaderTest.LoadValidData (0 ms)
+[ RUN      ] InputDataLoaderTest.LoadWithoutNormals
+[2026-02-05 18:07:21.620] [INFO] Starting data loading from: tests/data/temp_no_normals.yaml
+[2026-02-05 18:07:21.620] [DEBUG] Loading configuration...
+[2026-02-05 18:07:21.620] [DEBUG] Parsing configuration from: tests/data/temp_no_normals.yaml
+[2026-02-05 18:07:21.620] [DEBUG] Creating config structure...
+[2026-02-05 18:07:21.620] [DEBUG] Parsing pipeline section...
+[2026-02-05 18:07:21.620] [DEBUG] Pipeline config: n_dimensions=2, error_policy=tolerant, log_level=info
+[2026-02-05 18:07:21.620] [DEBUG] Parsing step1 section...
+[2026-02-05 18:07:21.620] [DEBUG] Step1: clustering_method=kmeans, dbscan_eps=0.500000, axes_method=variance, axes_bins=10
+[2026-02-05 18:07:21.620] [DEBUG] Parsing step2 section...
+[2026-02-05 18:07:21.620] [DEBUG] Step2: lambda=1.000000, mu=1.000000, max_degree=5, tolerance=0.001000
+[2026-02-05 18:07:21.620] [DEBUG] Parsing step3 section...
+[2026-02-05 18:07:21.620] [DEBUG] Step3: min_points=3, remove_parallel=true, merge_similar=true, remove_sparse=true
+[2026-02-05 18:07:21.620] [DEBUG] Parsing step4 section...
+[2026-02-05 18:07:21.620] [DEBUG] Step4: strict_mode=false, boundary_tolerance=0.000001, k_blurred=0.100000
+[2026-02-05 18:07:21.620] [DEBUG] Parsing input_files section...
+[2026-02-05 18:07:21.620] [DEBUG] Input files: points=tests/data/points_small.csv, normals=, tolerance_zones=, metadata=
+[2026-02-05 18:07:21.620] [DEBUG] Parsing output_files section...
+[2026-02-05 18:07:21.620] [DEBUG] Output files: graph=output/test.bin, identification_api=output/test_api.bin
+[2026-02-05 18:07:21.620] [DEBUG] Validating config...
+[2026-02-05 18:07:21.620] [DEBUG] Configuration validation passed
+[2026-02-05 18:07:21.620] [INFO] Configuration parsed successfully
+[2026-02-05 18:07:21.620] [INFO] Configuration loaded: n_dimensions=2
+[2026-02-05 18:07:21.620] [DEBUG] Loading points...
+[2026-02-05 18:07:21.620] [DEBUG] === Starting load_points() ===
+[2026-02-05 18:07:21.620] [DEBUG] Loading CSV from: tests/data/points_small.csv
+[2026-02-05 18:07:21.620] [DEBUG] Loaded CSV file: tests/data/points_small.csv (9 rows, 6 columns)
+[2026-02-05 18:07:21.620] [DEBUG] CSV loaded, rows: 9, columns: 6
+[2026-02-05 18:07:21.620] [DEBUG] Checking required columns: id, cluster_id
+[2026-02-05 18:07:21.620] [DEBUG] Available coordinate columns (x1..x3)
+[2026-02-05 18:07:21.620] [DEBUG] Config n_dimensions: 2, will load 2 dimensions
+[2026-02-05 18:07:21.620] [DEBUG] Coordinate x1 at column index 1
+[2026-02-05 18:07:21.620] [DEBUG] Coordinate x2 at column index 2
+[2026-02-05 18:07:21.620] [DEBUG] Weight column found at index 5
+[2026-02-05 18:07:21.620] [DEBUG] Loaded points: 9 points, 2 dimensions
+[2026-02-05 18:07:21.620] [DEBUG] === Finished load_points() ===
+[2026-02-05 18:07:21.620] [INFO] Loaded 9 points
+[2026-02-05 18:07:21.620] [INFO] Normals file not specified, skipping
+[2026-02-05 18:07:21.620] [INFO] Tolerance zones file not specified, skipping
+[2026-02-05 18:07:21.620] [INFO] Metadata file not specified, skipping
+[2026-02-05 18:07:21.620] [DEBUG] Validating loaded data...
+[2026-02-05 18:07:21.620] [DEBUG] === Starting validation ===
+[2026-02-05 18:07:21.620] [DEBUG] validate_config: returned 0 issues
+[2026-02-05 18:07:21.620] [DEBUG] validate_points: n_points=9, n_dimensions=2, config.n_dimensions=2
+[2026-02-05 18:07:21.620] [DEBUG] validate_points: returned 0 issues
+[2026-02-05 18:07:21.620] [DEBUG] validate_tolerance_zones: zones count=0
+[2026-02-05 18:07:21.620] [DEBUG] validate_tolerance_zones: no zones, returning
+[2026-02-05 18:07:21.620] [DEBUG] validate_tolerance_zones: returned 0 issues
+[2026-02-05 18:07:21.620] [DEBUG] validate_cross_references: returned 0 issues
+[2026-02-05 18:07:21.620] [DEBUG] Validation summary: 0 errors, 0 warnings
+[2026-02-05 18:07:21.620] [DEBUG] === Validation finished ===
+[2026-02-05 18:07:21.620] [INFO] Validation complete: 0 issues found
+[2026-02-05 18:07:21.620] [INFO] Data loading completed in 0.317534 ms
+[       OK ] InputDataLoaderTest.LoadWithoutNormals (0 ms)
+[ RUN      ] InputDataLoaderTest.LoadWithoutToleranceZones
+[2026-02-05 18:07:21.620] [INFO] Starting data loading from: tests/data/temp_no_tol.yaml
+[2026-02-05 18:07:21.620] [DEBUG] Loading configuration...
+[2026-02-05 18:07:21.620] [DEBUG] Parsing configuration from: tests/data/temp_no_tol.yaml
+[2026-02-05 18:07:21.620] [DEBUG] Creating config structure...
+[2026-02-05 18:07:21.620] [DEBUG] Parsing pipeline section...
+[2026-02-05 18:07:21.620] [DEBUG] Pipeline config: n_dimensions=2, error_policy=tolerant, log_level=info
+[2026-02-05 18:07:21.620] [DEBUG] Parsing step1 section...
+[2026-02-05 18:07:21.620] [DEBUG] Step1: clustering_method=kmeans, dbscan_eps=0.500000, axes_method=variance, axes_bins=10
+[2026-02-05 18:07:21.620] [DEBUG] Parsing step2 section...
+[2026-02-05 18:07:21.620] [DEBUG] Step2: lambda=1.000000, mu=1.000000, max_degree=5, tolerance=0.001000
+[2026-02-05 18:07:21.620] [DEBUG] Parsing step3 section...
+[2026-02-05 18:07:21.620] [DEBUG] Step3: min_points=3, remove_parallel=true, merge_similar=true, remove_sparse=true
+[2026-02-05 18:07:21.620] [DEBUG] Parsing step4 section...
+[2026-02-05 18:07:21.620] [DEBUG] Step4: strict_mode=false, boundary_tolerance=0.000001, k_blurred=0.100000
+[2026-02-05 18:07:21.620] [DEBUG] Parsing input_files section...
+[2026-02-05 18:07:21.620] [DEBUG] Input files: points=tests/data/points_small.csv, normals=, tolerance_zones=, metadata=
+[2026-02-05 18:07:21.620] [DEBUG] Parsing output_files section...
+[2026-02-05 18:07:21.620] [DEBUG] Output files: graph=output/test.bin, identification_api=output/test_api.bin
+[2026-02-05 18:07:21.620] [DEBUG] Validating config...
+[2026-02-05 18:07:21.620] [DEBUG] Configuration validation passed
+[2026-02-05 18:07:21.620] [INFO] Configuration parsed successfully
+[2026-02-05 18:07:21.620] [INFO] Configuration loaded: n_dimensions=2
+[2026-02-05 18:07:21.620] [DEBUG] Loading points...
+[2026-02-05 18:07:21.620] [DEBUG] === Starting load_points() ===
+[2026-02-05 18:07:21.620] [DEBUG] Loading CSV from: tests/data/points_small.csv
+[2026-02-05 18:07:21.620] [DEBUG] Loaded CSV file: tests/data/points_small.csv (9 rows, 6 columns)
+[2026-02-05 18:07:21.620] [DEBUG] CSV loaded, rows: 9, columns: 6
+[2026-02-05 18:07:21.620] [DEBUG] Checking required columns: id, cluster_id
+[2026-02-05 18:07:21.620] [DEBUG] Available coordinate columns (x1..x3)
+[2026-02-05 18:07:21.620] [DEBUG] Config n_dimensions: 2, will load 2 dimensions
+[2026-02-05 18:07:21.620] [DEBUG] Coordinate x1 at column index 1
+[2026-02-05 18:07:21.620] [DEBUG] Coordinate x2 at column index 2
+[2026-02-05 18:07:21.620] [DEBUG] Weight column found at index 5
+[2026-02-05 18:07:21.620] [DEBUG] Loaded points: 9 points, 2 dimensions
+[2026-02-05 18:07:21.620] [DEBUG] === Finished load_points() ===
+[2026-02-05 18:07:21.620] [INFO] Loaded 9 points
+[2026-02-05 18:07:21.620] [INFO] Normals file not specified, skipping
+[2026-02-05 18:07:21.620] [INFO] Tolerance zones file not specified, skipping
+[2026-02-05 18:07:21.620] [INFO] Metadata file not specified, skipping
+[2026-02-05 18:07:21.620] [DEBUG] Validating loaded data...
+[2026-02-05 18:07:21.621] [DEBUG] === Starting validation ===
+[2026-02-05 18:07:21.621] [DEBUG] validate_config: returned 0 issues
+[2026-02-05 18:07:21.621] [DEBUG] validate_points: n_points=9, n_dimensions=2, config.n_dimensions=2
+[2026-02-05 18:07:21.621] [DEBUG] validate_points: returned 0 issues
+[2026-02-05 18:07:21.621] [DEBUG] validate_tolerance_zones: zones count=0
+[2026-02-05 18:07:21.621] [DEBUG] validate_tolerance_zones: no zones, returning
+[2026-02-05 18:07:21.621] [DEBUG] validate_tolerance_zones: returned 0 issues
+[2026-02-05 18:07:21.621] [DEBUG] validate_cross_references: returned 0 issues
+[2026-02-05 18:07:21.621] [DEBUG] Validation summary: 0 errors, 0 warnings
+[2026-02-05 18:07:21.621] [DEBUG] === Validation finished ===
+[2026-02-05 18:07:21.621] [INFO] Validation complete: 0 issues found
+[2026-02-05 18:07:21.621] [INFO] Data loading completed in 0.286642 ms
+[       OK ] InputDataLoaderTest.LoadWithoutToleranceZones (0 ms)
+[ RUN      ] InputDataLoaderTest.MissingConfigFile
+[2026-02-05 18:07:21.621] [INFO] Starting data loading from: nonexistent.yaml
+[2026-02-05 18:07:21.621] [DEBUG] Loading configuration...
+[2026-02-05 18:07:21.621] [ERROR] Data loading failed: File not found: nonexistent.yaml
+[       OK ] InputDataLoaderTest.MissingConfigFile (0 ms)
+[ RUN      ] InputDataLoaderTest.MissingRequiredColumn
+[2026-02-05 18:07:21.621] [INFO] Starting data loading from: tests/data/temp_bad_points.yaml
+[2026-02-05 18:07:21.621] [DEBUG] Loading configuration...
+[2026-02-05 18:07:21.621] [ERROR] YAML parse error in 'tests/data/temp_bad_points.yaml': yaml-cpp: error at line 21, column 48: illegal map value
+[2026-02-05 18:07:21.621] [ERROR] File content (first 1000 chars):
+pipeline:
+  n_dimensions: 3
+step1:
+  clustering:
+    method: dbscan
+    eps: 0.3
+    min_samples: 5
+  axes:
+    method: conditional_variance
+step2:
+  lambda: 1.0
+  mu: 1.0
+step3:
+  remove_parallel: true
+  merge_similar: true
+  remove_sparse: true
+  check_consistency: true
+step4:
+  strict_mode: false
+input_files:
+  points: tests/data/bad_points.csvoutput_files:
+  graph: output/test.bin
+  identification_api: output/test_api.bin
+
+[2026-02-05 18:07:21.621] [ERROR] Data loading failed: Failed to parse YAML file 'tests/data/temp_bad_points.yaml': yaml-cpp: error at line 21, column 48: illegal map value
+/home/nikita/projects/papers/tests/test_input_data_loader.cpp:206: Failure
+Expected: { loader.load(); } throws an exception of type DataFormatError.
+  Actual: it throws YamlParseError with description "Failed to parse YAML file 'tests/data/temp_bad_points.yaml': yaml-cpp: error at line 21, column 48: illegal map value".
+[  FAILED  ] InputDataLoaderTest.MissingRequiredColumn (2 ms)
+[ RUN      ] InputDataLoaderTest.DimensionMismatch
+[2026-02-05 18:07:21.624] [INFO] Starting data loading from: tests/data/temp_dim_mismatch.yaml
+[2026-02-05 18:07:21.628] [DEBUG] Loading configuration...
+[2026-02-05 18:07:21.629] [DEBUG] Parsing configuration from: tests/data/temp_dim_mismatch.yaml
+[2026-02-05 18:07:21.629] [DEBUG] Creating config structure...
+[2026-02-05 18:07:21.629] [DEBUG] Parsing pipeline section...
+[2026-02-05 18:07:21.629] [DEBUG] Pipeline config: n_dimensions=5, error_policy=tolerant, log_level=info
+[2026-02-05 18:07:21.629] [DEBUG] Parsing step1 section...
+[2026-02-05 18:07:21.629] [DEBUG] Step1: clustering_method=dbscan, dbscan_eps=0.300000, axes_method=conditional_variance, axes_bins=10
+[2026-02-05 18:07:21.629] [DEBUG] Parsing step2 section...
+[2026-02-05 18:07:21.629] [DEBUG] Step2: lambda=1.000000, mu=1.000000, max_degree=5, tolerance=0.001000
+[2026-02-05 18:07:21.629] [DEBUG] Parsing step3 section...
+[2026-02-05 18:07:21.629] [DEBUG] Step3: min_points=3, remove_parallel=true, merge_similar=true, remove_sparse=true
+[2026-02-05 18:07:21.629] [DEBUG] Parsing step4 section...
+[2026-02-05 18:07:21.629] [DEBUG] Step4: strict_mode=false, boundary_tolerance=0.000001, k_blurred=0.100000
+[2026-02-05 18:07:21.629] [DEBUG] Parsing input_files section...
+[2026-02-05 18:07:21.629] [DEBUG] Input files: points=tests/data/points_small.csv, normals=, tolerance_zones=, metadata=
+[2026-02-05 18:07:21.629] [DEBUG] Parsing output_files section...
+[2026-02-05 18:07:21.629] [DEBUG] Output files: graph=output/test.bin, identification_api=output/test_api.bin
+[2026-02-05 18:07:21.629] [DEBUG] Validating config...
+[2026-02-05 18:07:21.629] [DEBUG] Configuration validation passed
+[2026-02-05 18:07:21.629] [INFO] Configuration parsed successfully
+[2026-02-05 18:07:21.629] [INFO] Configuration loaded: n_dimensions=5
+[2026-02-05 18:07:21.629] [DEBUG] Loading points...
+[2026-02-05 18:07:21.629] [DEBUG] === Starting load_points() ===
+[2026-02-05 18:07:21.629] [DEBUG] Loading CSV from: tests/data/points_small.csv
+[2026-02-05 18:07:21.629] [DEBUG] Loaded CSV file: tests/data/points_small.csv (9 rows, 6 columns)
+[2026-02-05 18:07:21.629] [DEBUG] CSV loaded, rows: 9, columns: 6
+[2026-02-05 18:07:21.629] [DEBUG] Checking required columns: id, cluster_id
+[2026-02-05 18:07:21.629] [DEBUG] Available coordinate columns (x1..x3)
+[2026-02-05 18:07:21.629] [DEBUG] Config n_dimensions: 5, will load 3 dimensions
+[2026-02-05 18:07:21.629] [DEBUG] Coordinate x1 at column index 1
+[2026-02-05 18:07:21.629] [DEBUG] Coordinate x2 at column index 2
+[2026-02-05 18:07:21.629] [DEBUG] Coordinate x3 at column index 3
+[2026-02-05 18:07:21.629] [DEBUG] Weight column found at index 5
+[2026-02-05 18:07:21.629] [DEBUG] Loaded points: 9 points, 3 dimensions
+[2026-02-05 18:07:21.629] [DEBUG] === Finished load_points() ===
+[2026-02-05 18:07:21.629] [INFO] Loaded 9 points
+[2026-02-05 18:07:21.629] [INFO] Normals file not specified, skipping
+[2026-02-05 18:07:21.629] [INFO] Tolerance zones file not specified, skipping
+[2026-02-05 18:07:21.629] [INFO] Metadata file not specified, skipping
+[2026-02-05 18:07:21.629] [DEBUG] Validating loaded data...
+[2026-02-05 18:07:21.629] [DEBUG] === Starting validation ===
+[2026-02-05 18:07:21.629] [DEBUG] validate_config: returned 0 issues
+[2026-02-05 18:07:21.629] [DEBUG] validate_points: n_points=9, n_dimensions=3, config.n_dimensions=5
+[2026-02-05 18:07:21.629] [DEBUG] validate_points: Dimension mismatch - Config expects 5 dimensions, points have 3
+[2026-02-05 18:07:21.629] [DEBUG] validate_points: returned 10 issues
+[2026-02-05 18:07:21.629] [DEBUG] validate_tolerance_zones: zones count=0
+[2026-02-05 18:07:21.629] [DEBUG] validate_tolerance_zones: no zones, returning
+[2026-02-05 18:07:21.629] [DEBUG] validate_tolerance_zones: returned 0 issues
+[2026-02-05 18:07:21.629] [DEBUG] validate_cross_references: returned 0 issues
+[2026-02-05 18:07:21.629] [DEBUG] Validation summary: 10 errors, 0 warnings
+[2026-02-05 18:07:21.629] [DEBUG]   [ERROR] Dimension mismatch - Config expects 5 dimensions, points have 3
+[2026-02-05 18:07:21.629] [DEBUG]   [ERROR] Point dimension mismatch - Point id=0 has 3 coordinates, expected 5
+[2026-02-05 18:07:21.630] [DEBUG]   [ERROR] Point dimension mismatch - Point id=1 has 3 coordinates, expected 5
+[2026-02-05 18:07:21.630] [DEBUG]   [ERROR] Point dimension mismatch - Point id=2 has 3 coordinates, expected 5
+[2026-02-05 18:07:21.630] [DEBUG]   [ERROR] Point dimension mismatch - Point id=3 has 3 coordinates, expected 5
+[2026-02-05 18:07:21.630] [DEBUG]   [ERROR] Point dimension mismatch - Point id=4 has 3 coordinates, expected 5
+[2026-02-05 18:07:21.630] [DEBUG]   [ERROR] Point dimension mismatch - Point id=5 has 3 coordinates, expected 5
+[2026-02-05 18:07:21.630] [DEBUG]   [ERROR] Point dimension mismatch - Point id=6 has 3 coordinates, expected 5
+[2026-02-05 18:07:21.630] [DEBUG]   [ERROR] Point dimension mismatch - Point id=7 has 3 coordinates, expected 5
+[2026-02-05 18:07:21.630] [DEBUG]   [ERROR] Point dimension mismatch - Point id=8 has 3 coordinates, expected 5
+[2026-02-05 18:07:21.630] [DEBUG] === Validation finished ===
+[2026-02-05 18:07:21.630] [ERROR] [ERROR] Dimension mismatch: Config expects 5 dimensions, points have 3
+[2026-02-05 18:07:21.630] [ERROR] [ERROR] Point dimension mismatch: Point id=0 has 3 coordinates, expected 5
+[2026-02-05 18:07:21.630] [ERROR] [ERROR] Point dimension mismatch: Point id=1 has 3 coordinates, expected 5
+[2026-02-05 18:07:21.630] [ERROR] [ERROR] Point dimension mismatch: Point id=2 has 3 coordinates, expected 5
+[2026-02-05 18:07:21.630] [ERROR] [ERROR] Point dimension mismatch: Point id=3 has 3 coordinates, expected 5
+[2026-02-05 18:07:21.630] [ERROR] [ERROR] Point dimension mismatch: Point id=4 has 3 coordinates, expected 5
+[2026-02-05 18:07:21.630] [ERROR] [ERROR] Point dimension mismatch: Point id=5 has 3 coordinates, expected 5
+[2026-02-05 18:07:21.630] [ERROR] [ERROR] Point dimension mismatch: Point id=6 has 3 coordinates, expected 5
+[2026-02-05 18:07:21.630] [ERROR] [ERROR] Point dimension mismatch: Point id=7 has 3 coordinates, expected 5
+[2026-02-05 18:07:21.630] [ERROR] [ERROR] Point dimension mismatch: Point id=8 has 3 coordinates, expected 5
+[2026-02-05 18:07:21.630] [INFO] Validation complete: 10 issues found
+[2026-02-05 18:07:21.630] [WARN] Continuing despite validation errors (tolerant mode)
+[2026-02-05 18:07:21.630] [INFO] Data loading completed in 1.650000 ms
+[       OK ] InputDataLoaderTest.DimensionMismatch (7 ms)
+[ RUN      ] InputDataLoaderTest.TolerantPolicy
+[2026-02-05 18:07:21.630] [INFO] Starting data loading from: tests/data/temp_tolerant.yaml
+[2026-02-05 18:07:21.630] [DEBUG] Loading configuration...
+[2026-02-05 18:07:21.630] [DEBUG] Parsing configuration from: tests/data/temp_tolerant.yaml
+[2026-02-05 18:07:21.630] [DEBUG] Creating config structure...
+[2026-02-05 18:07:21.630] [DEBUG] Parsing pipeline section...
+[2026-02-05 18:07:21.630] [DEBUG] Pipeline config: n_dimensions=3, error_policy=tolerant, log_level=info
+[2026-02-05 18:07:21.630] [DEBUG] Parsing step1 section...
+[2026-02-05 18:07:21.630] [DEBUG] Step1: clustering_method=dbscan, dbscan_eps=0.300000, axes_method=conditional_variance, axes_bins=10
+[2026-02-05 18:07:21.630] [DEBUG] Parsing step2 section...
+[2026-02-05 18:07:21.630] [DEBUG] Step2: lambda=1.000000, mu=1.000000, max_degree=5, tolerance=0.001000
+[2026-02-05 18:07:21.630] [DEBUG] Parsing step3 section...
+[2026-02-05 18:07:21.630] [DEBUG] Step3: min_points=3, remove_parallel=true, merge_similar=true, remove_sparse=true
+[2026-02-05 18:07:21.630] [DEBUG] Parsing step4 section...
+[2026-02-05 18:07:21.630] [DEBUG] Step4: strict_mode=false, boundary_tolerance=0.000001, k_blurred=0.100000
+[2026-02-05 18:07:21.630] [DEBUG] Parsing input_files section...
+[2026-02-05 18:07:21.630] [DEBUG] Input files: points=tests/data/points_small.csv, normals=tests/data/bad_normals.csv, tolerance_zones=, metadata=
+[2026-02-05 18:07:21.630] [DEBUG] Parsing output_files section...
+[2026-02-05 18:07:21.630] [DEBUG] Output files: graph=output/test.bin, identification_api=output/test_api.bin
+[2026-02-05 18:07:21.630] [DEBUG] Validating config...
+[2026-02-05 18:07:21.630] [DEBUG] Configuration validation passed
+[2026-02-05 18:07:21.630] [INFO] Configuration parsed successfully
+[2026-02-05 18:07:21.630] [INFO] Configuration loaded: n_dimensions=3
+[2026-02-05 18:07:21.630] [DEBUG] Loading points...
+[2026-02-05 18:07:21.630] [DEBUG] === Starting load_points() ===
+[2026-02-05 18:07:21.630] [DEBUG] Loading CSV from: tests/data/points_small.csv
+[2026-02-05 18:07:21.631] [DEBUG] Loaded CSV file: tests/data/points_small.csv (9 rows, 6 columns)
+[2026-02-05 18:07:21.631] [DEBUG] CSV loaded, rows: 9, columns: 6
+[2026-02-05 18:07:21.631] [DEBUG] Checking required columns: id, cluster_id
+[2026-02-05 18:07:21.631] [DEBUG] Available coordinate columns (x1..x3)
+[2026-02-05 18:07:21.631] [DEBUG] Config n_dimensions: 3, will load 3 dimensions
+[2026-02-05 18:07:21.631] [DEBUG] Coordinate x1 at column index 1
+[2026-02-05 18:07:21.631] [DEBUG] Coordinate x2 at column index 2
+[2026-02-05 18:07:21.631] [DEBUG] Coordinate x3 at column index 3
+[2026-02-05 18:07:21.631] [DEBUG] Weight column found at index 5
+[2026-02-05 18:07:21.631] [DEBUG] Loaded points: 9 points, 3 dimensions
+[2026-02-05 18:07:21.631] [DEBUG] === Finished load_points() ===
+[2026-02-05 18:07:21.631] [INFO] Loaded 9 points
+[2026-02-05 18:07:21.631] [DEBUG] Loading normals...
+[2026-02-05 18:07:21.631] [DEBUG] Loaded CSV file: tests/data/bad_normals.csv (2 rows, 5 columns)
+[2026-02-05 18:07:21.631] [WARN] Auto-normalized normal for point_id=1
+[2026-02-05 18:07:21.631] [INFO] Loaded normals for 9 points
+[2026-02-05 18:07:21.631] [INFO] Tolerance zones file not specified, skipping
+[2026-02-05 18:07:21.631] [INFO] Metadata file not specified, skipping
+[2026-02-05 18:07:21.631] [DEBUG] Validating loaded data...
+[2026-02-05 18:07:21.631] [DEBUG] === Starting validation ===
+[2026-02-05 18:07:21.631] [DEBUG] validate_config: returned 0 issues
+[2026-02-05 18:07:21.631] [DEBUG] validate_points: n_points=9, n_dimensions=3, config.n_dimensions=3
+[2026-02-05 18:07:21.631] [DEBUG] validate_points: returned 0 issues
+[2026-02-05 18:07:21.631] [DEBUG] validate_normals: normals.n_points=9, points.n_points=9, normals.n_dimensions=3
+[2026-02-05 18:07:21.631] [DEBUG] validate_normals: returned 7 issues
+[2026-02-05 18:07:21.631] [DEBUG] validate_tolerance_zones: zones count=0
+[2026-02-05 18:07:21.631] [DEBUG] validate_tolerance_zones: no zones, returning
+[2026-02-05 18:07:21.631] [DEBUG] validate_tolerance_zones: returned 0 issues
+[2026-02-05 18:07:21.631] [DEBUG] validate_cross_references: returned 0 issues
+[2026-02-05 18:07:21.631] [DEBUG] Validation summary: 7 errors, 0 warnings
+[2026-02-05 18:07:21.631] [DEBUG]   [ERROR] Zero normal vector - Normal index=2
+[2026-02-05 18:07:21.631] [DEBUG]   [ERROR] Zero normal vector - Normal index=3
+[2026-02-05 18:07:21.631] [DEBUG]   [ERROR] Zero normal vector - Normal index=4
+[2026-02-05 18:07:21.631] [DEBUG]   [ERROR] Zero normal vector - Normal index=5
+[2026-02-05 18:07:21.631] [DEBUG]   [ERROR] Zero normal vector - Normal index=6
+[2026-02-05 18:07:21.631] [DEBUG]   [ERROR] Zero normal vector - Normal index=7
+[2026-02-05 18:07:21.631] [DEBUG]   [ERROR] Zero normal vector - Normal index=8
+[2026-02-05 18:07:21.631] [DEBUG] === Validation finished ===
+[2026-02-05 18:07:21.631] [ERROR] [ERROR] Zero normal vector: Normal index=2
+[2026-02-05 18:07:21.631] [ERROR] [ERROR] Zero normal vector: Normal index=3
+[2026-02-05 18:07:21.631] [ERROR] [ERROR] Zero normal vector: Normal index=4
+[2026-02-05 18:07:21.631] [ERROR] [ERROR] Zero normal vector: Normal index=5
+[2026-02-05 18:07:21.631] [ERROR] [ERROR] Zero normal vector: Normal index=6
+[2026-02-05 18:07:21.631] [ERROR] [ERROR] Zero normal vector: Normal index=7
+[2026-02-05 18:07:21.631] [ERROR] [ERROR] Zero normal vector: Normal index=8
+[2026-02-05 18:07:21.631] [INFO] Validation complete: 7 issues found
+[2026-02-05 18:07:21.631] [WARN] Continuing despite validation errors (tolerant mode)
+[2026-02-05 18:07:21.631] [INFO] Data loading completed in 0.451916 ms
+[       OK ] InputDataLoaderTest.TolerantPolicy (0 ms)
+[ RUN      ] InputDataLoaderTest.StrictPolicy
+/home/nikita/projects/papers/tests/test_input_data_loader.cpp:357: Failure
+Value of: fs::exists("tests/data/bad_normals.csv")
+  Actual: false
+Expected: true
+[  FAILED  ] InputDataLoaderTest.StrictPolicy (0 ms)
+[----------] 8 tests from InputDataLoaderTest (11 ms total)
+
+[----------] 7 tests from JsonParserTest
+[ RUN      ] JsonParserTest.ParseValidJson
+[2026-02-05 18:07:21.631] [DEBUG] Parsing JSON metadata from: tests/data/metadata_small.json
+[2026-02-05 18:07:21.631] [DEBUG] JSON file loaded: tests/data/metadata_small.json
+[2026-02-05 18:07:21.631] [INFO] Metadata parsed: Small test dataset for unit tests
+[       OK ] JsonParserTest.ParseValidJson (0 ms)
+[ RUN      ] JsonParserTest.ParseMinimalJson
+[2026-02-05 18:07:21.631] [DEBUG] Parsing JSON metadata from: tests/data/temp_minimal.json
+[2026-02-05 18:07:21.631] [DEBUG] JSON file loaded: tests/data/temp_minimal.json
+[2026-02-05 18:07:21.631] [INFO] Metadata parsed: Test dataset
+[       OK ] JsonParserTest.ParseMinimalJson (0 ms)
+[ RUN      ] JsonParserTest.MissingFile
+[2026-02-05 18:07:21.631] [DEBUG] Parsing JSON metadata from: nonexistent.json
+[2026-02-05 18:07:21.631] [ERROR] Failed to load JSON file: nonexistent.json - File not found: nonexistent.json
+[       OK ] JsonParserTest.MissingFile (0 ms)
+[ RUN      ] JsonParserTest.InvalidJson
+[2026-02-05 18:07:21.631] [DEBUG] Parsing JSON metadata from: tests/data/temp_invalid.json
+[       OK ] JsonParserTest.InvalidJson (0 ms)
+[ RUN      ] JsonParserTest.EmptyJson
+[2026-02-05 18:07:21.631] [DEBUG] Parsing JSON metadata from: tests/data/temp_empty.json
+[2026-02-05 18:07:21.631] [DEBUG] JSON file loaded: tests/data/temp_empty.json
+[2026-02-05 18:07:21.631] [INFO] Metadata parsed: 
+[       OK ] JsonParserTest.EmptyJson (0 ms)
+[ RUN      ] JsonParserTest.CoordinateSystem
+[2026-02-05 18:07:21.631] [DEBUG] Parsing JSON metadata from: tests/data/temp_coords.json
+[2026-02-05 18:07:21.631] [DEBUG] JSON file loaded: tests/data/temp_coords.json
+[2026-02-05 18:07:21.631] [INFO] Metadata parsed: Test
+[       OK ] JsonParserTest.CoordinateSystem (0 ms)
+[ RUN      ] JsonParserTest.RawJsonAccess
+/home/nikita/projects/papers/tests/test_json_parser.cpp:143: Failure
+Value of: raw.contains("description")
+  Actual: false
+Expected: true
+/home/nikita/projects/papers/tests/test_json_parser.cpp:144: Failure
+Value of: raw.contains("n_dimensions")
+  Actual: false
+Expected: true
+unknown file: Failure
+C++ exception with description "[json.exception.type_error.305] cannot use operator[] with a string argument with null" thrown in the test body.
+[  FAILED  ] JsonParserTest.RawJsonAccess (0 ms)
+[----------] 7 tests from JsonParserTest (0 ms total)
+
+[----------] 3 tests from LoggerTest
+[ RUN      ] LoggerTest.SetLogLevel
+[       OK ] LoggerTest.SetLogLevel (0 ms)
+[ RUN      ] LoggerTest.SetOutputToFile
+[       OK ] LoggerTest.SetOutputToFile (0 ms)
+[ RUN      ] LoggerTest.LogLevels
+[       OK ] LoggerTest.LogLevels (0 ms)
+[----------] 3 tests from LoggerTest (0 ms total)
+
+[----------] 1 test from LoggerSingletonTest
+[ RUN      ] LoggerSingletonTest.SingletonPattern
+[       OK ] LoggerSingletonTest.SingletonPattern (0 ms)
+[----------] 1 test from LoggerSingletonTest (0 ms total)
+
+[----------] 3 tests from TimerTest
+[ RUN      ] TimerTest.BasicTiming
+[       OK ] TimerTest.BasicTiming (10 ms)
+[ RUN      ] TimerTest.NowMethod
+[       OK ] TimerTest.NowMethod (5 ms)
+[ RUN      ] TimerTest.Reset
+[       OK ] TimerTest.Reset (15 ms)
+[----------] 3 tests from TimerTest (31 ms total)
+
+[----------] Global test environment tear-down
+[==========] 54 tests from 8 test suites ran. (47 ms total)
+[  PASSED  ] 49 tests.
+[  FAILED  ] 5 tests, listed below:
+[  FAILED  ] DataValidatorTest.ValidatePoints
+[  FAILED  ] DataValidatorTest.ValidatePointsWithErrors
+[  FAILED  ] InputDataLoaderTest.MissingRequiredColumn
+[  FAILED  ] InputDataLoaderTest.StrictPolicy
+[  FAILED  ] JsonParserTest.RawJsonAccess
+
+ 5 FAILED TESTS

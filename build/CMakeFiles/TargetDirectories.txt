@@ -1,0 +1,10 @@
+/home/nikita/projects/papers/build/CMakeFiles/load_data.dir
+/home/nikita/projects/papers/build/CMakeFiles/step1_test.dir
+/home/nikita/projects/papers/build/CMakeFiles/run_tests.dir
+/home/nikita/projects/papers/build/CMakeFiles/test.dir
+/home/nikita/projects/papers/build/CMakeFiles/edit_cache.dir
+/home/nikita/projects/papers/build/CMakeFiles/rebuild_cache.dir
+/home/nikita/projects/papers/build/CMakeFiles/list_install_components.dir
+/home/nikita/projects/papers/build/CMakeFiles/install.dir
+/home/nikita/projects/papers/build/CMakeFiles/install/local.dir
+/home/nikita/projects/papers/build/CMakeFiles/install/strip.dir

@@ -1,0 +1,29 @@
+{
+  "description": "Синтетические 3D данные с четырьмя кластерами для тестирования пайплайна смешанной аппроксимации",
+  "source": "synthetic_generator",
+  "n_dimensions": 3,
+  "n_points": 27,
+  "n_clusters": 4,
+  "coordinate_system": {
+    "axis_names": ["x", "y", "z"],
+    "units": ["mm", "mm", "mm"]
+  },
+  "clustering": {
+    "method": "dbscan",
+    "parameters": {
+      "eps": 0.3,
+      "min_samples": 5
+    }
+  },
+  "tolerance": {
+    "method": "fixed_radius",
+    "value": 0.15,
+    "description": "Фиксированный радиус зон погрешности для всех границ"
+  },
+  "normal_computation": {
+    "method": "centroid",
+    "description": "Нормали вычислены как векторы от центроидов кластеров к точкам, затем нормализованы",
+    "note": "Нормали направлены внутрь кластеров"
+  },
+  "tags": ["synthetic", "test", "3D", "four_clusters"]
+}

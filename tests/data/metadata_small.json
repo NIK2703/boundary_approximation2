@@ -1,0 +1,27 @@
+{
+  "description": "Small test dataset for unit tests",
+  "source": "test_generator",
+  "n_dimensions": 3,
+  "n_points": 9,
+  "n_clusters": 4,
+  "coordinate_system": {
+    "axis_names": ["x", "y", "z"],
+    "units": ["mm", "mm", "mm"]
+  },
+  "clustering": {
+    "method": "dbscan",
+    "parameters": {
+      "eps": 0.3,
+      "min_samples": 5
+    }
+  },
+  "tolerance": {
+    "method": "fixed_radius",
+    "value": 0.15
+  },
+  "normal_computation": {
+    "method": "centroid",
+    "note": "Normals computed from centroids"
+  },
+  "tags": ["test", "small", "synthetic"]
+}

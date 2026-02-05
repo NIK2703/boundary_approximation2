@@ -565,3 +565,64 @@ bool DataValidator::is_normalized(const Eigen::VectorXd& v, double tolerance) {
     double norm = v.norm();
     return std::abs(norm - 1.0) < tolerance;
 }
+
+std::vector<DataValidator::ValidationIssue> DataValidator::validate_bounding_box(
+    const PointCloud& points,
+    const Eigen::VectorXd& min_bound,
+    const Eigen::VectorXd& max_bound,
+    const DataValidatorConfig& config
+) {
+    std::vector<ValidationIssue> issues;
+    
+    // Проверка размерностей
+    if (min_bound.size() != max_bound.size()) {
+        issues.push_back({
+            ValidationResult::ERROR,
+            "Bounding box dimension mismatch",
+            "min_bound and max_bound have different dimensions"
+        });
+        return issues;
+    }
+    
+    if (points.n_dimensions != min_bound.size()) {
+        issues.push_back({
+            ValidationResult::ERROR,
+            "Bounding box dimension mismatch with points",
+            "Points have " + std::to_string(points.n_dimensions) + 
+            " dimensions, bounding box has " + std::to_string(min_bound.size())
+        });
+        return issues;
+    }
+    
+    // Проверка, что min_bound <= max_bound
+    for (int d = 0; d < min_bound.size(); ++d) {
+        if (min_bound[d] > max_bound[d]) {
+            issues.push_back({
+                ValidationResult::ERROR,
+                "Invalid bounding box",
+                "min_bound[" + std::to_string(d) + "]=" + std::to_string(min_bound[d]) + 
+                " > max_bound[" + std::to_string(d) + "]=" + std::to_string(max_bound[d])
+            });
+        }
+    }
+    
+    // Проверка каждой точки
+    for (const auto& point : points.points) {
+        for (int d = 0; d < point.coordinates.size(); ++d) {
+            double coord = point.coordinates[d];
+            if (coord < min_bound[d] || coord > max_bound[d]) {
+                issues.push_back({
+                    ValidationResult::WARNING,
+                    "Point outside bounding box",
+                    "Point id=" + std::to_string(point.id) + 
+                    " has coordinate[" + std::to_string(d) + "]=" + std::to_string(coord) + 
+                    " outside [" + std::to_string(min_bound[d]) + ", " + 
+                    std::to_string(max_bound[d]) + "]"
+                });
+                break;  // Один issue на точку достаточно
+            }
+        }
+    }
+    
+    return issues;
+}

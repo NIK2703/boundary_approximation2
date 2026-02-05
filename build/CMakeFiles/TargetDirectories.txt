@@ -1,6 +1,8 @@
 /home/nikita/projects/papers/build/CMakeFiles/load_data.dir
+/home/nikita/projects/papers/build/CMakeFiles/load_data_cuda.dir
 /home/nikita/projects/papers/build/CMakeFiles/step1_test.dir
 /home/nikita/projects/papers/build/CMakeFiles/run_tests.dir
+/home/nikita/projects/papers/build/CMakeFiles/test_cuda_kernels.dir
 /home/nikita/projects/papers/build/CMakeFiles/test.dir
 /home/nikita/projects/papers/build/CMakeFiles/edit_cache.dir
 /home/nikita/projects/papers/build/CMakeFiles/rebuild_cache.dir

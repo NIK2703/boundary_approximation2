@@ -5,6 +5,7 @@
 #include "boundary_graph.hpp"
 #include "hierarchy_builder.hpp"
 #include "../data_loading/types.hpp"
+#include "../data_loading/data_preprocessor.hpp"
 #include "../utils/logger.hpp"
 
 /**
@@ -40,6 +41,17 @@ struct Step1PipelineConfig {
     bool validate_axes = true;
     float axes_validation_tolerance = 1e-6f;
     
+    // Препроцессинг (Шаг 1.1)
+    bool enable_preprocessing = true;
+    bool enable_validation = true;       // Валидация данных (1.1.1)
+    bool enable_outlier_removal = true;  // Удаление выбросов (1.1.2)
+    std::string outlier_method = "iqr";   // "iqr", "zscore", "lof"
+    double outlier_multiplier = 1.5;      // Множитель IQR
+    double zscore_threshold = 3.0;       // Порог Z-score
+    int lof_k = 5;                        // Параметр K для LOF
+    double lof_threshold = 1.5;           // Порог LOF
+    bool strict_preprocessing = false;    // Strict mode
+    
     // Общие
     bool verbose = false;
     bool validate_result = true;
@@ -54,6 +66,18 @@ struct Step1Result {
     bool success = false;
     std::string error_message;
     double total_time_ms = 0.0;
+    
+    // Статистика препроцессинга
+    struct PreprocessingInfo {
+        bool was_applied = false;
+        size_t input_points = 0;
+        size_t output_points = 0;
+        size_t removed_by_validation = 0;
+        size_t removed_by_outliers = 0;
+        double preprocessing_time_ms = 0.0;
+        bool validation_passed = false;
+        std::vector<std::string> validation_issues;
+    } preprocessing;
 };
 
 /**
@@ -86,9 +110,17 @@ public:
 private:
     Step1PipelineConfig config_;
     std::unique_ptr<HierarchyBuilder> builder_;
+    std::unique_ptr<data_loading::DataPreprocessor> preprocessor_;
     Logger& logger_;
 
     Step1Result build_hierarchy(const PointCloud& points);
+    
+    // Препроцессинг данных
+    std::optional<PointCloud> preprocess_data(
+        const PointCloud& points, 
+        const std::optional<NormalCloud>& normals,
+        data_loading::PreprocessingResult& preprocess_result
+    );
 };
 
 } // namespace step1

@@ -1,0 +1,1 @@
+-I/home/nikita/projects/papers/src -I/home/nikita/projects/papers/src/cuda -isystem /home/nikita/miniconda3/include -isystem /usr/include/eigen3

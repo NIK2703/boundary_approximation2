@@ -1,19 +1,19 @@
-Start testing: Feb 05 18:20 +06
+Start testing: Feb 05 21:51 +06
 ----------------------------------------------------------
 1/1 Testing: AllTests
 1/1 Test: AllTests
 Command: "/home/nikita/projects/papers/build/run_tests"
 Directory: /home/nikita/projects/papers/build
-"AllTests" start time: Feb 05 18:20 +06
+"AllTests" start time: Feb 05 21:51 +06
 Output:
 ----------------------------------------------------------
 /home/nikita/projects/papers/build/run_tests: /home/nikita/miniconda3/lib/libstdc++.so.6: version `GLIBCXX_3.4.32' not found (required by /home/nikita/projects/papers/build/run_tests)
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Failed.
-"AllTests" end time: Feb 05 18:20 +06
+"AllTests" end time: Feb 05 21:51 +06
 "AllTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Feb 05 18:20 +06
+End testing: Feb 05 21:51 +06

@@ -73,85 +73,127 @@ CMakeFiles/step1_test.dir/tests/step1_standalone_test.cpp.o: CMakeFiles/step1_te
 CMakeFiles/step1_test.dir/tests/step1_standalone_test.cpp.o: /home/nikita/projects/papers/tests/step1_standalone_test.cpp
 CMakeFiles/step1_test.dir/tests/step1_standalone_test.cpp.o: CMakeFiles/step1_test.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/step1_test.dir/tests/step1_standalone_test.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/step1_test.dir/tests/step1_standalone_test.cpp.o -MF CMakeFiles/step1_test.dir/tests/step1_standalone_test.cpp.o.d -o CMakeFiles/step1_test.dir/tests/step1_standalone_test.cpp.o -c /home/nikita/projects/papers/tests/step1_standalone_test.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/step1_test.dir/tests/step1_standalone_test.cpp.o -MF CMakeFiles/step1_test.dir/tests/step1_standalone_test.cpp.o.d -o CMakeFiles/step1_test.dir/tests/step1_standalone_test.cpp.o -c /home/nikita/projects/papers/tests/step1_standalone_test.cpp
 
 CMakeFiles/step1_test.dir/tests/step1_standalone_test.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/step1_test.dir/tests/step1_standalone_test.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/tests/step1_standalone_test.cpp > CMakeFiles/step1_test.dir/tests/step1_standalone_test.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/tests/step1_standalone_test.cpp > CMakeFiles/step1_test.dir/tests/step1_standalone_test.cpp.i
 
 CMakeFiles/step1_test.dir/tests/step1_standalone_test.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/step1_test.dir/tests/step1_standalone_test.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/tests/step1_standalone_test.cpp -o CMakeFiles/step1_test.dir/tests/step1_standalone_test.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/tests/step1_standalone_test.cpp -o CMakeFiles/step1_test.dir/tests/step1_standalone_test.cpp.s
 
 CMakeFiles/step1_test.dir/src/step1/axes_selector.cpp.o: CMakeFiles/step1_test.dir/flags.make
 CMakeFiles/step1_test.dir/src/step1/axes_selector.cpp.o: /home/nikita/projects/papers/src/step1/axes_selector.cpp
 CMakeFiles/step1_test.dir/src/step1/axes_selector.cpp.o: CMakeFiles/step1_test.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/step1_test.dir/src/step1/axes_selector.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/step1_test.dir/src/step1/axes_selector.cpp.o -MF CMakeFiles/step1_test.dir/src/step1/axes_selector.cpp.o.d -o CMakeFiles/step1_test.dir/src/step1/axes_selector.cpp.o -c /home/nikita/projects/papers/src/step1/axes_selector.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/step1_test.dir/src/step1/axes_selector.cpp.o -MF CMakeFiles/step1_test.dir/src/step1/axes_selector.cpp.o.d -o CMakeFiles/step1_test.dir/src/step1/axes_selector.cpp.o -c /home/nikita/projects/papers/src/step1/axes_selector.cpp
 
 CMakeFiles/step1_test.dir/src/step1/axes_selector.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/step1_test.dir/src/step1/axes_selector.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/step1/axes_selector.cpp > CMakeFiles/step1_test.dir/src/step1/axes_selector.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/step1/axes_selector.cpp > CMakeFiles/step1_test.dir/src/step1/axes_selector.cpp.i
 
 CMakeFiles/step1_test.dir/src/step1/axes_selector.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/step1_test.dir/src/step1/axes_selector.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/step1/axes_selector.cpp -o CMakeFiles/step1_test.dir/src/step1/axes_selector.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/step1/axes_selector.cpp -o CMakeFiles/step1_test.dir/src/step1/axes_selector.cpp.s
 
 CMakeFiles/step1_test.dir/src/step1/clustering.cpp.o: CMakeFiles/step1_test.dir/flags.make
 CMakeFiles/step1_test.dir/src/step1/clustering.cpp.o: /home/nikita/projects/papers/src/step1/clustering.cpp
 CMakeFiles/step1_test.dir/src/step1/clustering.cpp.o: CMakeFiles/step1_test.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/step1_test.dir/src/step1/clustering.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/step1_test.dir/src/step1/clustering.cpp.o -MF CMakeFiles/step1_test.dir/src/step1/clustering.cpp.o.d -o CMakeFiles/step1_test.dir/src/step1/clustering.cpp.o -c /home/nikita/projects/papers/src/step1/clustering.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/step1_test.dir/src/step1/clustering.cpp.o -MF CMakeFiles/step1_test.dir/src/step1/clustering.cpp.o.d -o CMakeFiles/step1_test.dir/src/step1/clustering.cpp.o -c /home/nikita/projects/papers/src/step1/clustering.cpp
 
 CMakeFiles/step1_test.dir/src/step1/clustering.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/step1_test.dir/src/step1/clustering.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/step1/clustering.cpp > CMakeFiles/step1_test.dir/src/step1/clustering.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/step1/clustering.cpp > CMakeFiles/step1_test.dir/src/step1/clustering.cpp.i
 
 CMakeFiles/step1_test.dir/src/step1/clustering.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/step1_test.dir/src/step1/clustering.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/step1/clustering.cpp -o CMakeFiles/step1_test.dir/src/step1/clustering.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/step1/clustering.cpp -o CMakeFiles/step1_test.dir/src/step1/clustering.cpp.s
 
 CMakeFiles/step1_test.dir/src/step1/hierarchy_builder.cpp.o: CMakeFiles/step1_test.dir/flags.make
 CMakeFiles/step1_test.dir/src/step1/hierarchy_builder.cpp.o: /home/nikita/projects/papers/src/step1/hierarchy_builder.cpp
 CMakeFiles/step1_test.dir/src/step1/hierarchy_builder.cpp.o: CMakeFiles/step1_test.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/step1_test.dir/src/step1/hierarchy_builder.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/step1_test.dir/src/step1/hierarchy_builder.cpp.o -MF CMakeFiles/step1_test.dir/src/step1/hierarchy_builder.cpp.o.d -o CMakeFiles/step1_test.dir/src/step1/hierarchy_builder.cpp.o -c /home/nikita/projects/papers/src/step1/hierarchy_builder.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/step1_test.dir/src/step1/hierarchy_builder.cpp.o -MF CMakeFiles/step1_test.dir/src/step1/hierarchy_builder.cpp.o.d -o CMakeFiles/step1_test.dir/src/step1/hierarchy_builder.cpp.o -c /home/nikita/projects/papers/src/step1/hierarchy_builder.cpp
 
 CMakeFiles/step1_test.dir/src/step1/hierarchy_builder.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/step1_test.dir/src/step1/hierarchy_builder.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/step1/hierarchy_builder.cpp > CMakeFiles/step1_test.dir/src/step1/hierarchy_builder.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/step1/hierarchy_builder.cpp > CMakeFiles/step1_test.dir/src/step1/hierarchy_builder.cpp.i
 
 CMakeFiles/step1_test.dir/src/step1/hierarchy_builder.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/step1_test.dir/src/step1/hierarchy_builder.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/step1/hierarchy_builder.cpp -o CMakeFiles/step1_test.dir/src/step1/hierarchy_builder.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/step1/hierarchy_builder.cpp -o CMakeFiles/step1_test.dir/src/step1/hierarchy_builder.cpp.s
 
 CMakeFiles/step1_test.dir/src/step1/step1_pipeline.cpp.o: CMakeFiles/step1_test.dir/flags.make
 CMakeFiles/step1_test.dir/src/step1/step1_pipeline.cpp.o: /home/nikita/projects/papers/src/step1/step1_pipeline.cpp
 CMakeFiles/step1_test.dir/src/step1/step1_pipeline.cpp.o: CMakeFiles/step1_test.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/step1_test.dir/src/step1/step1_pipeline.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/step1_test.dir/src/step1/step1_pipeline.cpp.o -MF CMakeFiles/step1_test.dir/src/step1/step1_pipeline.cpp.o.d -o CMakeFiles/step1_test.dir/src/step1/step1_pipeline.cpp.o -c /home/nikita/projects/papers/src/step1/step1_pipeline.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/step1_test.dir/src/step1/step1_pipeline.cpp.o -MF CMakeFiles/step1_test.dir/src/step1/step1_pipeline.cpp.o.d -o CMakeFiles/step1_test.dir/src/step1/step1_pipeline.cpp.o -c /home/nikita/projects/papers/src/step1/step1_pipeline.cpp
 
 CMakeFiles/step1_test.dir/src/step1/step1_pipeline.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/step1_test.dir/src/step1/step1_pipeline.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/step1/step1_pipeline.cpp > CMakeFiles/step1_test.dir/src/step1/step1_pipeline.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/step1/step1_pipeline.cpp > CMakeFiles/step1_test.dir/src/step1/step1_pipeline.cpp.i
 
 CMakeFiles/step1_test.dir/src/step1/step1_pipeline.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/step1_test.dir/src/step1/step1_pipeline.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/step1/step1_pipeline.cpp -o CMakeFiles/step1_test.dir/src/step1/step1_pipeline.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/step1/step1_pipeline.cpp -o CMakeFiles/step1_test.dir/src/step1/step1_pipeline.cpp.s
 
 CMakeFiles/step1_test.dir/src/utils/logger.cpp.o: CMakeFiles/step1_test.dir/flags.make
 CMakeFiles/step1_test.dir/src/utils/logger.cpp.o: /home/nikita/projects/papers/src/utils/logger.cpp
 CMakeFiles/step1_test.dir/src/utils/logger.cpp.o: CMakeFiles/step1_test.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/step1_test.dir/src/utils/logger.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/step1_test.dir/src/utils/logger.cpp.o -MF CMakeFiles/step1_test.dir/src/utils/logger.cpp.o.d -o CMakeFiles/step1_test.dir/src/utils/logger.cpp.o -c /home/nikita/projects/papers/src/utils/logger.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/step1_test.dir/src/utils/logger.cpp.o -MF CMakeFiles/step1_test.dir/src/utils/logger.cpp.o.d -o CMakeFiles/step1_test.dir/src/utils/logger.cpp.o -c /home/nikita/projects/papers/src/utils/logger.cpp
 
 CMakeFiles/step1_test.dir/src/utils/logger.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/step1_test.dir/src/utils/logger.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/utils/logger.cpp > CMakeFiles/step1_test.dir/src/utils/logger.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/utils/logger.cpp > CMakeFiles/step1_test.dir/src/utils/logger.cpp.i
 
 CMakeFiles/step1_test.dir/src/utils/logger.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/step1_test.dir/src/utils/logger.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/utils/logger.cpp -o CMakeFiles/step1_test.dir/src/utils/logger.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/utils/logger.cpp -o CMakeFiles/step1_test.dir/src/utils/logger.cpp.s
+
+CMakeFiles/step1_test.dir/src/data_loading/data_validator.cpp.o: CMakeFiles/step1_test.dir/flags.make
+CMakeFiles/step1_test.dir/src/data_loading/data_validator.cpp.o: /home/nikita/projects/papers/src/data_loading/data_validator.cpp
+CMakeFiles/step1_test.dir/src/data_loading/data_validator.cpp.o: CMakeFiles/step1_test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/step1_test.dir/src/data_loading/data_validator.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/step1_test.dir/src/data_loading/data_validator.cpp.o -MF CMakeFiles/step1_test.dir/src/data_loading/data_validator.cpp.o.d -o CMakeFiles/step1_test.dir/src/data_loading/data_validator.cpp.o -c /home/nikita/projects/papers/src/data_loading/data_validator.cpp
+
+CMakeFiles/step1_test.dir/src/data_loading/data_validator.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/step1_test.dir/src/data_loading/data_validator.cpp.i"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/data_loading/data_validator.cpp > CMakeFiles/step1_test.dir/src/data_loading/data_validator.cpp.i
+
+CMakeFiles/step1_test.dir/src/data_loading/data_validator.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/step1_test.dir/src/data_loading/data_validator.cpp.s"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/data_loading/data_validator.cpp -o CMakeFiles/step1_test.dir/src/data_loading/data_validator.cpp.s
+
+CMakeFiles/step1_test.dir/src/data_loading/outlier_remover.cpp.o: CMakeFiles/step1_test.dir/flags.make
+CMakeFiles/step1_test.dir/src/data_loading/outlier_remover.cpp.o: /home/nikita/projects/papers/src/data_loading/outlier_remover.cpp
+CMakeFiles/step1_test.dir/src/data_loading/outlier_remover.cpp.o: CMakeFiles/step1_test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/step1_test.dir/src/data_loading/outlier_remover.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/step1_test.dir/src/data_loading/outlier_remover.cpp.o -MF CMakeFiles/step1_test.dir/src/data_loading/outlier_remover.cpp.o.d -o CMakeFiles/step1_test.dir/src/data_loading/outlier_remover.cpp.o -c /home/nikita/projects/papers/src/data_loading/outlier_remover.cpp
+
+CMakeFiles/step1_test.dir/src/data_loading/outlier_remover.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/step1_test.dir/src/data_loading/outlier_remover.cpp.i"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/data_loading/outlier_remover.cpp > CMakeFiles/step1_test.dir/src/data_loading/outlier_remover.cpp.i
+
+CMakeFiles/step1_test.dir/src/data_loading/outlier_remover.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/step1_test.dir/src/data_loading/outlier_remover.cpp.s"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/data_loading/outlier_remover.cpp -o CMakeFiles/step1_test.dir/src/data_loading/outlier_remover.cpp.s
+
+CMakeFiles/step1_test.dir/src/data_loading/data_preprocessor.cpp.o: CMakeFiles/step1_test.dir/flags.make
+CMakeFiles/step1_test.dir/src/data_loading/data_preprocessor.cpp.o: /home/nikita/projects/papers/src/data_loading/data_preprocessor.cpp
+CMakeFiles/step1_test.dir/src/data_loading/data_preprocessor.cpp.o: CMakeFiles/step1_test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/step1_test.dir/src/data_loading/data_preprocessor.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/step1_test.dir/src/data_loading/data_preprocessor.cpp.o -MF CMakeFiles/step1_test.dir/src/data_loading/data_preprocessor.cpp.o.d -o CMakeFiles/step1_test.dir/src/data_loading/data_preprocessor.cpp.o -c /home/nikita/projects/papers/src/data_loading/data_preprocessor.cpp
+
+CMakeFiles/step1_test.dir/src/data_loading/data_preprocessor.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/step1_test.dir/src/data_loading/data_preprocessor.cpp.i"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/data_loading/data_preprocessor.cpp > CMakeFiles/step1_test.dir/src/data_loading/data_preprocessor.cpp.i
+
+CMakeFiles/step1_test.dir/src/data_loading/data_preprocessor.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/step1_test.dir/src/data_loading/data_preprocessor.cpp.s"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/data_loading/data_preprocessor.cpp -o CMakeFiles/step1_test.dir/src/data_loading/data_preprocessor.cpp.s
 
 # Object files for target step1_test
 step1_test_OBJECTS = \
@@ -160,7 +202,10 @@ step1_test_OBJECTS = \
 "CMakeFiles/step1_test.dir/src/step1/clustering.cpp.o" \
 "CMakeFiles/step1_test.dir/src/step1/hierarchy_builder.cpp.o" \
 "CMakeFiles/step1_test.dir/src/step1/step1_pipeline.cpp.o" \
-"CMakeFiles/step1_test.dir/src/utils/logger.cpp.o"
+"CMakeFiles/step1_test.dir/src/utils/logger.cpp.o" \
+"CMakeFiles/step1_test.dir/src/data_loading/data_validator.cpp.o" \
+"CMakeFiles/step1_test.dir/src/data_loading/outlier_remover.cpp.o" \
+"CMakeFiles/step1_test.dir/src/data_loading/data_preprocessor.cpp.o"
 
 # External object files for target step1_test
 step1_test_EXTERNAL_OBJECTS =
@@ -171,9 +216,12 @@ step1_test: CMakeFiles/step1_test.dir/src/step1/clustering.cpp.o
 step1_test: CMakeFiles/step1_test.dir/src/step1/hierarchy_builder.cpp.o
 step1_test: CMakeFiles/step1_test.dir/src/step1/step1_pipeline.cpp.o
 step1_test: CMakeFiles/step1_test.dir/src/utils/logger.cpp.o
+step1_test: CMakeFiles/step1_test.dir/src/data_loading/data_validator.cpp.o
+step1_test: CMakeFiles/step1_test.dir/src/data_loading/outlier_remover.cpp.o
+step1_test: CMakeFiles/step1_test.dir/src/data_loading/data_preprocessor.cpp.o
 step1_test: CMakeFiles/step1_test.dir/build.make
 step1_test: CMakeFiles/step1_test.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Linking CXX executable step1_test"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking CXX executable step1_test"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/step1_test.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

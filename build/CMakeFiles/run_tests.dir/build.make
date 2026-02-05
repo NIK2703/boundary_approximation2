@@ -73,169 +73,225 @@ CMakeFiles/run_tests.dir/tests/test_config_parser.cpp.o: CMakeFiles/run_tests.di
 CMakeFiles/run_tests.dir/tests/test_config_parser.cpp.o: /home/nikita/projects/papers/tests/test_config_parser.cpp
 CMakeFiles/run_tests.dir/tests/test_config_parser.cpp.o: CMakeFiles/run_tests.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/run_tests.dir/tests/test_config_parser.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/tests/test_config_parser.cpp.o -MF CMakeFiles/run_tests.dir/tests/test_config_parser.cpp.o.d -o CMakeFiles/run_tests.dir/tests/test_config_parser.cpp.o -c /home/nikita/projects/papers/tests/test_config_parser.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/tests/test_config_parser.cpp.o -MF CMakeFiles/run_tests.dir/tests/test_config_parser.cpp.o.d -o CMakeFiles/run_tests.dir/tests/test_config_parser.cpp.o -c /home/nikita/projects/papers/tests/test_config_parser.cpp
 
 CMakeFiles/run_tests.dir/tests/test_config_parser.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/run_tests.dir/tests/test_config_parser.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/tests/test_config_parser.cpp > CMakeFiles/run_tests.dir/tests/test_config_parser.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/tests/test_config_parser.cpp > CMakeFiles/run_tests.dir/tests/test_config_parser.cpp.i
 
 CMakeFiles/run_tests.dir/tests/test_config_parser.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/run_tests.dir/tests/test_config_parser.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/tests/test_config_parser.cpp -o CMakeFiles/run_tests.dir/tests/test_config_parser.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/tests/test_config_parser.cpp -o CMakeFiles/run_tests.dir/tests/test_config_parser.cpp.s
 
 CMakeFiles/run_tests.dir/tests/test_csv_parser.cpp.o: CMakeFiles/run_tests.dir/flags.make
 CMakeFiles/run_tests.dir/tests/test_csv_parser.cpp.o: /home/nikita/projects/papers/tests/test_csv_parser.cpp
 CMakeFiles/run_tests.dir/tests/test_csv_parser.cpp.o: CMakeFiles/run_tests.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/run_tests.dir/tests/test_csv_parser.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/tests/test_csv_parser.cpp.o -MF CMakeFiles/run_tests.dir/tests/test_csv_parser.cpp.o.d -o CMakeFiles/run_tests.dir/tests/test_csv_parser.cpp.o -c /home/nikita/projects/papers/tests/test_csv_parser.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/tests/test_csv_parser.cpp.o -MF CMakeFiles/run_tests.dir/tests/test_csv_parser.cpp.o.d -o CMakeFiles/run_tests.dir/tests/test_csv_parser.cpp.o -c /home/nikita/projects/papers/tests/test_csv_parser.cpp
 
 CMakeFiles/run_tests.dir/tests/test_csv_parser.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/run_tests.dir/tests/test_csv_parser.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/tests/test_csv_parser.cpp > CMakeFiles/run_tests.dir/tests/test_csv_parser.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/tests/test_csv_parser.cpp > CMakeFiles/run_tests.dir/tests/test_csv_parser.cpp.i
 
 CMakeFiles/run_tests.dir/tests/test_csv_parser.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/run_tests.dir/tests/test_csv_parser.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/tests/test_csv_parser.cpp -o CMakeFiles/run_tests.dir/tests/test_csv_parser.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/tests/test_csv_parser.cpp -o CMakeFiles/run_tests.dir/tests/test_csv_parser.cpp.s
 
 CMakeFiles/run_tests.dir/tests/test_data_validator.cpp.o: CMakeFiles/run_tests.dir/flags.make
 CMakeFiles/run_tests.dir/tests/test_data_validator.cpp.o: /home/nikita/projects/papers/tests/test_data_validator.cpp
 CMakeFiles/run_tests.dir/tests/test_data_validator.cpp.o: CMakeFiles/run_tests.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/run_tests.dir/tests/test_data_validator.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/tests/test_data_validator.cpp.o -MF CMakeFiles/run_tests.dir/tests/test_data_validator.cpp.o.d -o CMakeFiles/run_tests.dir/tests/test_data_validator.cpp.o -c /home/nikita/projects/papers/tests/test_data_validator.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/tests/test_data_validator.cpp.o -MF CMakeFiles/run_tests.dir/tests/test_data_validator.cpp.o.d -o CMakeFiles/run_tests.dir/tests/test_data_validator.cpp.o -c /home/nikita/projects/papers/tests/test_data_validator.cpp
 
 CMakeFiles/run_tests.dir/tests/test_data_validator.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/run_tests.dir/tests/test_data_validator.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/tests/test_data_validator.cpp > CMakeFiles/run_tests.dir/tests/test_data_validator.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/tests/test_data_validator.cpp > CMakeFiles/run_tests.dir/tests/test_data_validator.cpp.i
 
 CMakeFiles/run_tests.dir/tests/test_data_validator.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/run_tests.dir/tests/test_data_validator.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/tests/test_data_validator.cpp -o CMakeFiles/run_tests.dir/tests/test_data_validator.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/tests/test_data_validator.cpp -o CMakeFiles/run_tests.dir/tests/test_data_validator.cpp.s
 
 CMakeFiles/run_tests.dir/tests/test_input_data_loader.cpp.o: CMakeFiles/run_tests.dir/flags.make
 CMakeFiles/run_tests.dir/tests/test_input_data_loader.cpp.o: /home/nikita/projects/papers/tests/test_input_data_loader.cpp
 CMakeFiles/run_tests.dir/tests/test_input_data_loader.cpp.o: CMakeFiles/run_tests.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/run_tests.dir/tests/test_input_data_loader.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/tests/test_input_data_loader.cpp.o -MF CMakeFiles/run_tests.dir/tests/test_input_data_loader.cpp.o.d -o CMakeFiles/run_tests.dir/tests/test_input_data_loader.cpp.o -c /home/nikita/projects/papers/tests/test_input_data_loader.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/tests/test_input_data_loader.cpp.o -MF CMakeFiles/run_tests.dir/tests/test_input_data_loader.cpp.o.d -o CMakeFiles/run_tests.dir/tests/test_input_data_loader.cpp.o -c /home/nikita/projects/papers/tests/test_input_data_loader.cpp
 
 CMakeFiles/run_tests.dir/tests/test_input_data_loader.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/run_tests.dir/tests/test_input_data_loader.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/tests/test_input_data_loader.cpp > CMakeFiles/run_tests.dir/tests/test_input_data_loader.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/tests/test_input_data_loader.cpp > CMakeFiles/run_tests.dir/tests/test_input_data_loader.cpp.i
 
 CMakeFiles/run_tests.dir/tests/test_input_data_loader.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/run_tests.dir/tests/test_input_data_loader.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/tests/test_input_data_loader.cpp -o CMakeFiles/run_tests.dir/tests/test_input_data_loader.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/tests/test_input_data_loader.cpp -o CMakeFiles/run_tests.dir/tests/test_input_data_loader.cpp.s
 
 CMakeFiles/run_tests.dir/tests/test_json_parser.cpp.o: CMakeFiles/run_tests.dir/flags.make
 CMakeFiles/run_tests.dir/tests/test_json_parser.cpp.o: /home/nikita/projects/papers/tests/test_json_parser.cpp
 CMakeFiles/run_tests.dir/tests/test_json_parser.cpp.o: CMakeFiles/run_tests.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/run_tests.dir/tests/test_json_parser.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/tests/test_json_parser.cpp.o -MF CMakeFiles/run_tests.dir/tests/test_json_parser.cpp.o.d -o CMakeFiles/run_tests.dir/tests/test_json_parser.cpp.o -c /home/nikita/projects/papers/tests/test_json_parser.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/tests/test_json_parser.cpp.o -MF CMakeFiles/run_tests.dir/tests/test_json_parser.cpp.o.d -o CMakeFiles/run_tests.dir/tests/test_json_parser.cpp.o -c /home/nikita/projects/papers/tests/test_json_parser.cpp
 
 CMakeFiles/run_tests.dir/tests/test_json_parser.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/run_tests.dir/tests/test_json_parser.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/tests/test_json_parser.cpp > CMakeFiles/run_tests.dir/tests/test_json_parser.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/tests/test_json_parser.cpp > CMakeFiles/run_tests.dir/tests/test_json_parser.cpp.i
 
 CMakeFiles/run_tests.dir/tests/test_json_parser.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/run_tests.dir/tests/test_json_parser.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/tests/test_json_parser.cpp -o CMakeFiles/run_tests.dir/tests/test_json_parser.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/tests/test_json_parser.cpp -o CMakeFiles/run_tests.dir/tests/test_json_parser.cpp.s
+
+CMakeFiles/run_tests.dir/tests/test_outlier_remover.cpp.o: CMakeFiles/run_tests.dir/flags.make
+CMakeFiles/run_tests.dir/tests/test_outlier_remover.cpp.o: /home/nikita/projects/papers/tests/test_outlier_remover.cpp
+CMakeFiles/run_tests.dir/tests/test_outlier_remover.cpp.o: CMakeFiles/run_tests.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/run_tests.dir/tests/test_outlier_remover.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/tests/test_outlier_remover.cpp.o -MF CMakeFiles/run_tests.dir/tests/test_outlier_remover.cpp.o.d -o CMakeFiles/run_tests.dir/tests/test_outlier_remover.cpp.o -c /home/nikita/projects/papers/tests/test_outlier_remover.cpp
+
+CMakeFiles/run_tests.dir/tests/test_outlier_remover.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/run_tests.dir/tests/test_outlier_remover.cpp.i"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/tests/test_outlier_remover.cpp > CMakeFiles/run_tests.dir/tests/test_outlier_remover.cpp.i
+
+CMakeFiles/run_tests.dir/tests/test_outlier_remover.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/run_tests.dir/tests/test_outlier_remover.cpp.s"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/tests/test_outlier_remover.cpp -o CMakeFiles/run_tests.dir/tests/test_outlier_remover.cpp.s
+
+CMakeFiles/run_tests.dir/tests/test_data_preprocessor.cpp.o: CMakeFiles/run_tests.dir/flags.make
+CMakeFiles/run_tests.dir/tests/test_data_preprocessor.cpp.o: /home/nikita/projects/papers/tests/test_data_preprocessor.cpp
+CMakeFiles/run_tests.dir/tests/test_data_preprocessor.cpp.o: CMakeFiles/run_tests.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/run_tests.dir/tests/test_data_preprocessor.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/tests/test_data_preprocessor.cpp.o -MF CMakeFiles/run_tests.dir/tests/test_data_preprocessor.cpp.o.d -o CMakeFiles/run_tests.dir/tests/test_data_preprocessor.cpp.o -c /home/nikita/projects/papers/tests/test_data_preprocessor.cpp
+
+CMakeFiles/run_tests.dir/tests/test_data_preprocessor.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/run_tests.dir/tests/test_data_preprocessor.cpp.i"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/tests/test_data_preprocessor.cpp > CMakeFiles/run_tests.dir/tests/test_data_preprocessor.cpp.i
+
+CMakeFiles/run_tests.dir/tests/test_data_preprocessor.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/run_tests.dir/tests/test_data_preprocessor.cpp.s"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/tests/test_data_preprocessor.cpp -o CMakeFiles/run_tests.dir/tests/test_data_preprocessor.cpp.s
 
 CMakeFiles/run_tests.dir/tests/test_utils.cpp.o: CMakeFiles/run_tests.dir/flags.make
 CMakeFiles/run_tests.dir/tests/test_utils.cpp.o: /home/nikita/projects/papers/tests/test_utils.cpp
 CMakeFiles/run_tests.dir/tests/test_utils.cpp.o: CMakeFiles/run_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/run_tests.dir/tests/test_utils.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/tests/test_utils.cpp.o -MF CMakeFiles/run_tests.dir/tests/test_utils.cpp.o.d -o CMakeFiles/run_tests.dir/tests/test_utils.cpp.o -c /home/nikita/projects/papers/tests/test_utils.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/run_tests.dir/tests/test_utils.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/tests/test_utils.cpp.o -MF CMakeFiles/run_tests.dir/tests/test_utils.cpp.o.d -o CMakeFiles/run_tests.dir/tests/test_utils.cpp.o -c /home/nikita/projects/papers/tests/test_utils.cpp
 
 CMakeFiles/run_tests.dir/tests/test_utils.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/run_tests.dir/tests/test_utils.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/tests/test_utils.cpp > CMakeFiles/run_tests.dir/tests/test_utils.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/tests/test_utils.cpp > CMakeFiles/run_tests.dir/tests/test_utils.cpp.i
 
 CMakeFiles/run_tests.dir/tests/test_utils.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/run_tests.dir/tests/test_utils.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/tests/test_utils.cpp -o CMakeFiles/run_tests.dir/tests/test_utils.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/tests/test_utils.cpp -o CMakeFiles/run_tests.dir/tests/test_utils.cpp.s
 
 CMakeFiles/run_tests.dir/tests/main.cpp.o: CMakeFiles/run_tests.dir/flags.make
 CMakeFiles/run_tests.dir/tests/main.cpp.o: /home/nikita/projects/papers/tests/main.cpp
 CMakeFiles/run_tests.dir/tests/main.cpp.o: CMakeFiles/run_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/run_tests.dir/tests/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/tests/main.cpp.o -MF CMakeFiles/run_tests.dir/tests/main.cpp.o.d -o CMakeFiles/run_tests.dir/tests/main.cpp.o -c /home/nikita/projects/papers/tests/main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/run_tests.dir/tests/main.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/tests/main.cpp.o -MF CMakeFiles/run_tests.dir/tests/main.cpp.o.d -o CMakeFiles/run_tests.dir/tests/main.cpp.o -c /home/nikita/projects/papers/tests/main.cpp
 
 CMakeFiles/run_tests.dir/tests/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/run_tests.dir/tests/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/tests/main.cpp > CMakeFiles/run_tests.dir/tests/main.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/tests/main.cpp > CMakeFiles/run_tests.dir/tests/main.cpp.i
 
 CMakeFiles/run_tests.dir/tests/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/run_tests.dir/tests/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/tests/main.cpp -o CMakeFiles/run_tests.dir/tests/main.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/tests/main.cpp -o CMakeFiles/run_tests.dir/tests/main.cpp.s
 
 CMakeFiles/run_tests.dir/src/data_loading/input_data_loader.cpp.o: CMakeFiles/run_tests.dir/flags.make
 CMakeFiles/run_tests.dir/src/data_loading/input_data_loader.cpp.o: /home/nikita/projects/papers/src/data_loading/input_data_loader.cpp
 CMakeFiles/run_tests.dir/src/data_loading/input_data_loader.cpp.o: CMakeFiles/run_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/run_tests.dir/src/data_loading/input_data_loader.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/src/data_loading/input_data_loader.cpp.o -MF CMakeFiles/run_tests.dir/src/data_loading/input_data_loader.cpp.o.d -o CMakeFiles/run_tests.dir/src/data_loading/input_data_loader.cpp.o -c /home/nikita/projects/papers/src/data_loading/input_data_loader.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/run_tests.dir/src/data_loading/input_data_loader.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/src/data_loading/input_data_loader.cpp.o -MF CMakeFiles/run_tests.dir/src/data_loading/input_data_loader.cpp.o.d -o CMakeFiles/run_tests.dir/src/data_loading/input_data_loader.cpp.o -c /home/nikita/projects/papers/src/data_loading/input_data_loader.cpp
 
 CMakeFiles/run_tests.dir/src/data_loading/input_data_loader.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/run_tests.dir/src/data_loading/input_data_loader.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/data_loading/input_data_loader.cpp > CMakeFiles/run_tests.dir/src/data_loading/input_data_loader.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/data_loading/input_data_loader.cpp > CMakeFiles/run_tests.dir/src/data_loading/input_data_loader.cpp.i
 
 CMakeFiles/run_tests.dir/src/data_loading/input_data_loader.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/run_tests.dir/src/data_loading/input_data_loader.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/data_loading/input_data_loader.cpp -o CMakeFiles/run_tests.dir/src/data_loading/input_data_loader.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/data_loading/input_data_loader.cpp -o CMakeFiles/run_tests.dir/src/data_loading/input_data_loader.cpp.s
 
 CMakeFiles/run_tests.dir/src/data_loading/config_parser.cpp.o: CMakeFiles/run_tests.dir/flags.make
 CMakeFiles/run_tests.dir/src/data_loading/config_parser.cpp.o: /home/nikita/projects/papers/src/data_loading/config_parser.cpp
 CMakeFiles/run_tests.dir/src/data_loading/config_parser.cpp.o: CMakeFiles/run_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/run_tests.dir/src/data_loading/config_parser.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/src/data_loading/config_parser.cpp.o -MF CMakeFiles/run_tests.dir/src/data_loading/config_parser.cpp.o.d -o CMakeFiles/run_tests.dir/src/data_loading/config_parser.cpp.o -c /home/nikita/projects/papers/src/data_loading/config_parser.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/run_tests.dir/src/data_loading/config_parser.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/src/data_loading/config_parser.cpp.o -MF CMakeFiles/run_tests.dir/src/data_loading/config_parser.cpp.o.d -o CMakeFiles/run_tests.dir/src/data_loading/config_parser.cpp.o -c /home/nikita/projects/papers/src/data_loading/config_parser.cpp
 
 CMakeFiles/run_tests.dir/src/data_loading/config_parser.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/run_tests.dir/src/data_loading/config_parser.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/data_loading/config_parser.cpp > CMakeFiles/run_tests.dir/src/data_loading/config_parser.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/data_loading/config_parser.cpp > CMakeFiles/run_tests.dir/src/data_loading/config_parser.cpp.i
 
 CMakeFiles/run_tests.dir/src/data_loading/config_parser.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/run_tests.dir/src/data_loading/config_parser.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/data_loading/config_parser.cpp -o CMakeFiles/run_tests.dir/src/data_loading/config_parser.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/data_loading/config_parser.cpp -o CMakeFiles/run_tests.dir/src/data_loading/config_parser.cpp.s
 
 CMakeFiles/run_tests.dir/src/data_loading/json_parser.cpp.o: CMakeFiles/run_tests.dir/flags.make
 CMakeFiles/run_tests.dir/src/data_loading/json_parser.cpp.o: /home/nikita/projects/papers/src/data_loading/json_parser.cpp
 CMakeFiles/run_tests.dir/src/data_loading/json_parser.cpp.o: CMakeFiles/run_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/run_tests.dir/src/data_loading/json_parser.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/src/data_loading/json_parser.cpp.o -MF CMakeFiles/run_tests.dir/src/data_loading/json_parser.cpp.o.d -o CMakeFiles/run_tests.dir/src/data_loading/json_parser.cpp.o -c /home/nikita/projects/papers/src/data_loading/json_parser.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/run_tests.dir/src/data_loading/json_parser.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/src/data_loading/json_parser.cpp.o -MF CMakeFiles/run_tests.dir/src/data_loading/json_parser.cpp.o.d -o CMakeFiles/run_tests.dir/src/data_loading/json_parser.cpp.o -c /home/nikita/projects/papers/src/data_loading/json_parser.cpp
 
 CMakeFiles/run_tests.dir/src/data_loading/json_parser.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/run_tests.dir/src/data_loading/json_parser.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/data_loading/json_parser.cpp > CMakeFiles/run_tests.dir/src/data_loading/json_parser.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/data_loading/json_parser.cpp > CMakeFiles/run_tests.dir/src/data_loading/json_parser.cpp.i
 
 CMakeFiles/run_tests.dir/src/data_loading/json_parser.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/run_tests.dir/src/data_loading/json_parser.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/data_loading/json_parser.cpp -o CMakeFiles/run_tests.dir/src/data_loading/json_parser.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/data_loading/json_parser.cpp -o CMakeFiles/run_tests.dir/src/data_loading/json_parser.cpp.s
 
 CMakeFiles/run_tests.dir/src/data_loading/data_validator.cpp.o: CMakeFiles/run_tests.dir/flags.make
 CMakeFiles/run_tests.dir/src/data_loading/data_validator.cpp.o: /home/nikita/projects/papers/src/data_loading/data_validator.cpp
 CMakeFiles/run_tests.dir/src/data_loading/data_validator.cpp.o: CMakeFiles/run_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/run_tests.dir/src/data_loading/data_validator.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/src/data_loading/data_validator.cpp.o -MF CMakeFiles/run_tests.dir/src/data_loading/data_validator.cpp.o.d -o CMakeFiles/run_tests.dir/src/data_loading/data_validator.cpp.o -c /home/nikita/projects/papers/src/data_loading/data_validator.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/run_tests.dir/src/data_loading/data_validator.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/src/data_loading/data_validator.cpp.o -MF CMakeFiles/run_tests.dir/src/data_loading/data_validator.cpp.o.d -o CMakeFiles/run_tests.dir/src/data_loading/data_validator.cpp.o -c /home/nikita/projects/papers/src/data_loading/data_validator.cpp
 
 CMakeFiles/run_tests.dir/src/data_loading/data_validator.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/run_tests.dir/src/data_loading/data_validator.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/data_loading/data_validator.cpp > CMakeFiles/run_tests.dir/src/data_loading/data_validator.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/data_loading/data_validator.cpp > CMakeFiles/run_tests.dir/src/data_loading/data_validator.cpp.i
 
 CMakeFiles/run_tests.dir/src/data_loading/data_validator.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/run_tests.dir/src/data_loading/data_validator.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/data_loading/data_validator.cpp -o CMakeFiles/run_tests.dir/src/data_loading/data_validator.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/data_loading/data_validator.cpp -o CMakeFiles/run_tests.dir/src/data_loading/data_validator.cpp.s
+
+CMakeFiles/run_tests.dir/src/data_loading/outlier_remover.cpp.o: CMakeFiles/run_tests.dir/flags.make
+CMakeFiles/run_tests.dir/src/data_loading/outlier_remover.cpp.o: /home/nikita/projects/papers/src/data_loading/outlier_remover.cpp
+CMakeFiles/run_tests.dir/src/data_loading/outlier_remover.cpp.o: CMakeFiles/run_tests.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/run_tests.dir/src/data_loading/outlier_remover.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/src/data_loading/outlier_remover.cpp.o -MF CMakeFiles/run_tests.dir/src/data_loading/outlier_remover.cpp.o.d -o CMakeFiles/run_tests.dir/src/data_loading/outlier_remover.cpp.o -c /home/nikita/projects/papers/src/data_loading/outlier_remover.cpp
+
+CMakeFiles/run_tests.dir/src/data_loading/outlier_remover.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/run_tests.dir/src/data_loading/outlier_remover.cpp.i"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/data_loading/outlier_remover.cpp > CMakeFiles/run_tests.dir/src/data_loading/outlier_remover.cpp.i
+
+CMakeFiles/run_tests.dir/src/data_loading/outlier_remover.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/run_tests.dir/src/data_loading/outlier_remover.cpp.s"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/data_loading/outlier_remover.cpp -o CMakeFiles/run_tests.dir/src/data_loading/outlier_remover.cpp.s
+
+CMakeFiles/run_tests.dir/src/data_loading/data_preprocessor.cpp.o: CMakeFiles/run_tests.dir/flags.make
+CMakeFiles/run_tests.dir/src/data_loading/data_preprocessor.cpp.o: /home/nikita/projects/papers/src/data_loading/data_preprocessor.cpp
+CMakeFiles/run_tests.dir/src/data_loading/data_preprocessor.cpp.o: CMakeFiles/run_tests.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/run_tests.dir/src/data_loading/data_preprocessor.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/src/data_loading/data_preprocessor.cpp.o -MF CMakeFiles/run_tests.dir/src/data_loading/data_preprocessor.cpp.o.d -o CMakeFiles/run_tests.dir/src/data_loading/data_preprocessor.cpp.o -c /home/nikita/projects/papers/src/data_loading/data_preprocessor.cpp
+
+CMakeFiles/run_tests.dir/src/data_loading/data_preprocessor.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/run_tests.dir/src/data_loading/data_preprocessor.cpp.i"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/data_loading/data_preprocessor.cpp > CMakeFiles/run_tests.dir/src/data_loading/data_preprocessor.cpp.i
+
+CMakeFiles/run_tests.dir/src/data_loading/data_preprocessor.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/run_tests.dir/src/data_loading/data_preprocessor.cpp.s"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/data_loading/data_preprocessor.cpp -o CMakeFiles/run_tests.dir/src/data_loading/data_preprocessor.cpp.s
 
 CMakeFiles/run_tests.dir/src/utils/logger.cpp.o: CMakeFiles/run_tests.dir/flags.make
 CMakeFiles/run_tests.dir/src/utils/logger.cpp.o: /home/nikita/projects/papers/src/utils/logger.cpp
 CMakeFiles/run_tests.dir/src/utils/logger.cpp.o: CMakeFiles/run_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/run_tests.dir/src/utils/logger.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/src/utils/logger.cpp.o -MF CMakeFiles/run_tests.dir/src/utils/logger.cpp.o.d -o CMakeFiles/run_tests.dir/src/utils/logger.cpp.o -c /home/nikita/projects/papers/src/utils/logger.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/run_tests.dir/src/utils/logger.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/run_tests.dir/src/utils/logger.cpp.o -MF CMakeFiles/run_tests.dir/src/utils/logger.cpp.o.d -o CMakeFiles/run_tests.dir/src/utils/logger.cpp.o -c /home/nikita/projects/papers/src/utils/logger.cpp
 
 CMakeFiles/run_tests.dir/src/utils/logger.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/run_tests.dir/src/utils/logger.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/utils/logger.cpp > CMakeFiles/run_tests.dir/src/utils/logger.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/utils/logger.cpp > CMakeFiles/run_tests.dir/src/utils/logger.cpp.i
 
 CMakeFiles/run_tests.dir/src/utils/logger.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/run_tests.dir/src/utils/logger.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/utils/logger.cpp -o CMakeFiles/run_tests.dir/src/utils/logger.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/utils/logger.cpp -o CMakeFiles/run_tests.dir/src/utils/logger.cpp.s
 
 # Object files for target run_tests
 run_tests_OBJECTS = \
@@ -244,12 +300,16 @@ run_tests_OBJECTS = \
 "CMakeFiles/run_tests.dir/tests/test_data_validator.cpp.o" \
 "CMakeFiles/run_tests.dir/tests/test_input_data_loader.cpp.o" \
 "CMakeFiles/run_tests.dir/tests/test_json_parser.cpp.o" \
+"CMakeFiles/run_tests.dir/tests/test_outlier_remover.cpp.o" \
+"CMakeFiles/run_tests.dir/tests/test_data_preprocessor.cpp.o" \
 "CMakeFiles/run_tests.dir/tests/test_utils.cpp.o" \
 "CMakeFiles/run_tests.dir/tests/main.cpp.o" \
 "CMakeFiles/run_tests.dir/src/data_loading/input_data_loader.cpp.o" \
 "CMakeFiles/run_tests.dir/src/data_loading/config_parser.cpp.o" \
 "CMakeFiles/run_tests.dir/src/data_loading/json_parser.cpp.o" \
 "CMakeFiles/run_tests.dir/src/data_loading/data_validator.cpp.o" \
+"CMakeFiles/run_tests.dir/src/data_loading/outlier_remover.cpp.o" \
+"CMakeFiles/run_tests.dir/src/data_loading/data_preprocessor.cpp.o" \
 "CMakeFiles/run_tests.dir/src/utils/logger.cpp.o"
 
 # External object files for target run_tests
@@ -260,17 +320,21 @@ run_tests: CMakeFiles/run_tests.dir/tests/test_csv_parser.cpp.o
 run_tests: CMakeFiles/run_tests.dir/tests/test_data_validator.cpp.o
 run_tests: CMakeFiles/run_tests.dir/tests/test_input_data_loader.cpp.o
 run_tests: CMakeFiles/run_tests.dir/tests/test_json_parser.cpp.o
+run_tests: CMakeFiles/run_tests.dir/tests/test_outlier_remover.cpp.o
+run_tests: CMakeFiles/run_tests.dir/tests/test_data_preprocessor.cpp.o
 run_tests: CMakeFiles/run_tests.dir/tests/test_utils.cpp.o
 run_tests: CMakeFiles/run_tests.dir/tests/main.cpp.o
 run_tests: CMakeFiles/run_tests.dir/src/data_loading/input_data_loader.cpp.o
 run_tests: CMakeFiles/run_tests.dir/src/data_loading/config_parser.cpp.o
 run_tests: CMakeFiles/run_tests.dir/src/data_loading/json_parser.cpp.o
 run_tests: CMakeFiles/run_tests.dir/src/data_loading/data_validator.cpp.o
+run_tests: CMakeFiles/run_tests.dir/src/data_loading/outlier_remover.cpp.o
+run_tests: CMakeFiles/run_tests.dir/src/data_loading/data_preprocessor.cpp.o
 run_tests: CMakeFiles/run_tests.dir/src/utils/logger.cpp.o
 run_tests: CMakeFiles/run_tests.dir/build.make
 run_tests: /home/nikita/miniconda3/lib/libgtest.so.1.11.0
 run_tests: CMakeFiles/run_tests.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Linking CXX executable run_tests"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Linking CXX executable run_tests"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/run_tests.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

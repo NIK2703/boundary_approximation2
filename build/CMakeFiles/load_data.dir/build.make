@@ -73,141 +73,169 @@ CMakeFiles/load_data.dir/src/main.cpp.o: CMakeFiles/load_data.dir/flags.make
 CMakeFiles/load_data.dir/src/main.cpp.o: /home/nikita/projects/papers/src/main.cpp
 CMakeFiles/load_data.dir/src/main.cpp.o: CMakeFiles/load_data.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/load_data.dir/src/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/load_data.dir/src/main.cpp.o -MF CMakeFiles/load_data.dir/src/main.cpp.o.d -o CMakeFiles/load_data.dir/src/main.cpp.o -c /home/nikita/projects/papers/src/main.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/load_data.dir/src/main.cpp.o -MF CMakeFiles/load_data.dir/src/main.cpp.o.d -o CMakeFiles/load_data.dir/src/main.cpp.o -c /home/nikita/projects/papers/src/main.cpp
 
 CMakeFiles/load_data.dir/src/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/load_data.dir/src/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/main.cpp > CMakeFiles/load_data.dir/src/main.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/main.cpp > CMakeFiles/load_data.dir/src/main.cpp.i
 
 CMakeFiles/load_data.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/load_data.dir/src/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/main.cpp -o CMakeFiles/load_data.dir/src/main.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/main.cpp -o CMakeFiles/load_data.dir/src/main.cpp.s
 
 CMakeFiles/load_data.dir/src/data_loading/input_data_loader.cpp.o: CMakeFiles/load_data.dir/flags.make
 CMakeFiles/load_data.dir/src/data_loading/input_data_loader.cpp.o: /home/nikita/projects/papers/src/data_loading/input_data_loader.cpp
 CMakeFiles/load_data.dir/src/data_loading/input_data_loader.cpp.o: CMakeFiles/load_data.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/load_data.dir/src/data_loading/input_data_loader.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/load_data.dir/src/data_loading/input_data_loader.cpp.o -MF CMakeFiles/load_data.dir/src/data_loading/input_data_loader.cpp.o.d -o CMakeFiles/load_data.dir/src/data_loading/input_data_loader.cpp.o -c /home/nikita/projects/papers/src/data_loading/input_data_loader.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/load_data.dir/src/data_loading/input_data_loader.cpp.o -MF CMakeFiles/load_data.dir/src/data_loading/input_data_loader.cpp.o.d -o CMakeFiles/load_data.dir/src/data_loading/input_data_loader.cpp.o -c /home/nikita/projects/papers/src/data_loading/input_data_loader.cpp
 
 CMakeFiles/load_data.dir/src/data_loading/input_data_loader.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/load_data.dir/src/data_loading/input_data_loader.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/data_loading/input_data_loader.cpp > CMakeFiles/load_data.dir/src/data_loading/input_data_loader.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/data_loading/input_data_loader.cpp > CMakeFiles/load_data.dir/src/data_loading/input_data_loader.cpp.i
 
 CMakeFiles/load_data.dir/src/data_loading/input_data_loader.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/load_data.dir/src/data_loading/input_data_loader.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/data_loading/input_data_loader.cpp -o CMakeFiles/load_data.dir/src/data_loading/input_data_loader.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/data_loading/input_data_loader.cpp -o CMakeFiles/load_data.dir/src/data_loading/input_data_loader.cpp.s
 
 CMakeFiles/load_data.dir/src/data_loading/config_parser.cpp.o: CMakeFiles/load_data.dir/flags.make
 CMakeFiles/load_data.dir/src/data_loading/config_parser.cpp.o: /home/nikita/projects/papers/src/data_loading/config_parser.cpp
 CMakeFiles/load_data.dir/src/data_loading/config_parser.cpp.o: CMakeFiles/load_data.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/load_data.dir/src/data_loading/config_parser.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/load_data.dir/src/data_loading/config_parser.cpp.o -MF CMakeFiles/load_data.dir/src/data_loading/config_parser.cpp.o.d -o CMakeFiles/load_data.dir/src/data_loading/config_parser.cpp.o -c /home/nikita/projects/papers/src/data_loading/config_parser.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/load_data.dir/src/data_loading/config_parser.cpp.o -MF CMakeFiles/load_data.dir/src/data_loading/config_parser.cpp.o.d -o CMakeFiles/load_data.dir/src/data_loading/config_parser.cpp.o -c /home/nikita/projects/papers/src/data_loading/config_parser.cpp
 
 CMakeFiles/load_data.dir/src/data_loading/config_parser.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/load_data.dir/src/data_loading/config_parser.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/data_loading/config_parser.cpp > CMakeFiles/load_data.dir/src/data_loading/config_parser.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/data_loading/config_parser.cpp > CMakeFiles/load_data.dir/src/data_loading/config_parser.cpp.i
 
 CMakeFiles/load_data.dir/src/data_loading/config_parser.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/load_data.dir/src/data_loading/config_parser.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/data_loading/config_parser.cpp -o CMakeFiles/load_data.dir/src/data_loading/config_parser.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/data_loading/config_parser.cpp -o CMakeFiles/load_data.dir/src/data_loading/config_parser.cpp.s
 
 CMakeFiles/load_data.dir/src/data_loading/json_parser.cpp.o: CMakeFiles/load_data.dir/flags.make
 CMakeFiles/load_data.dir/src/data_loading/json_parser.cpp.o: /home/nikita/projects/papers/src/data_loading/json_parser.cpp
 CMakeFiles/load_data.dir/src/data_loading/json_parser.cpp.o: CMakeFiles/load_data.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/load_data.dir/src/data_loading/json_parser.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/load_data.dir/src/data_loading/json_parser.cpp.o -MF CMakeFiles/load_data.dir/src/data_loading/json_parser.cpp.o.d -o CMakeFiles/load_data.dir/src/data_loading/json_parser.cpp.o -c /home/nikita/projects/papers/src/data_loading/json_parser.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/load_data.dir/src/data_loading/json_parser.cpp.o -MF CMakeFiles/load_data.dir/src/data_loading/json_parser.cpp.o.d -o CMakeFiles/load_data.dir/src/data_loading/json_parser.cpp.o -c /home/nikita/projects/papers/src/data_loading/json_parser.cpp
 
 CMakeFiles/load_data.dir/src/data_loading/json_parser.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/load_data.dir/src/data_loading/json_parser.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/data_loading/json_parser.cpp > CMakeFiles/load_data.dir/src/data_loading/json_parser.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/data_loading/json_parser.cpp > CMakeFiles/load_data.dir/src/data_loading/json_parser.cpp.i
 
 CMakeFiles/load_data.dir/src/data_loading/json_parser.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/load_data.dir/src/data_loading/json_parser.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/data_loading/json_parser.cpp -o CMakeFiles/load_data.dir/src/data_loading/json_parser.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/data_loading/json_parser.cpp -o CMakeFiles/load_data.dir/src/data_loading/json_parser.cpp.s
 
 CMakeFiles/load_data.dir/src/data_loading/data_validator.cpp.o: CMakeFiles/load_data.dir/flags.make
 CMakeFiles/load_data.dir/src/data_loading/data_validator.cpp.o: /home/nikita/projects/papers/src/data_loading/data_validator.cpp
 CMakeFiles/load_data.dir/src/data_loading/data_validator.cpp.o: CMakeFiles/load_data.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/load_data.dir/src/data_loading/data_validator.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/load_data.dir/src/data_loading/data_validator.cpp.o -MF CMakeFiles/load_data.dir/src/data_loading/data_validator.cpp.o.d -o CMakeFiles/load_data.dir/src/data_loading/data_validator.cpp.o -c /home/nikita/projects/papers/src/data_loading/data_validator.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/load_data.dir/src/data_loading/data_validator.cpp.o -MF CMakeFiles/load_data.dir/src/data_loading/data_validator.cpp.o.d -o CMakeFiles/load_data.dir/src/data_loading/data_validator.cpp.o -c /home/nikita/projects/papers/src/data_loading/data_validator.cpp
 
 CMakeFiles/load_data.dir/src/data_loading/data_validator.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/load_data.dir/src/data_loading/data_validator.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/data_loading/data_validator.cpp > CMakeFiles/load_data.dir/src/data_loading/data_validator.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/data_loading/data_validator.cpp > CMakeFiles/load_data.dir/src/data_loading/data_validator.cpp.i
 
 CMakeFiles/load_data.dir/src/data_loading/data_validator.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/load_data.dir/src/data_loading/data_validator.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/data_loading/data_validator.cpp -o CMakeFiles/load_data.dir/src/data_loading/data_validator.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/data_loading/data_validator.cpp -o CMakeFiles/load_data.dir/src/data_loading/data_validator.cpp.s
+
+CMakeFiles/load_data.dir/src/data_loading/outlier_remover.cpp.o: CMakeFiles/load_data.dir/flags.make
+CMakeFiles/load_data.dir/src/data_loading/outlier_remover.cpp.o: /home/nikita/projects/papers/src/data_loading/outlier_remover.cpp
+CMakeFiles/load_data.dir/src/data_loading/outlier_remover.cpp.o: CMakeFiles/load_data.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/load_data.dir/src/data_loading/outlier_remover.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/load_data.dir/src/data_loading/outlier_remover.cpp.o -MF CMakeFiles/load_data.dir/src/data_loading/outlier_remover.cpp.o.d -o CMakeFiles/load_data.dir/src/data_loading/outlier_remover.cpp.o -c /home/nikita/projects/papers/src/data_loading/outlier_remover.cpp
+
+CMakeFiles/load_data.dir/src/data_loading/outlier_remover.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/load_data.dir/src/data_loading/outlier_remover.cpp.i"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/data_loading/outlier_remover.cpp > CMakeFiles/load_data.dir/src/data_loading/outlier_remover.cpp.i
+
+CMakeFiles/load_data.dir/src/data_loading/outlier_remover.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/load_data.dir/src/data_loading/outlier_remover.cpp.s"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/data_loading/outlier_remover.cpp -o CMakeFiles/load_data.dir/src/data_loading/outlier_remover.cpp.s
+
+CMakeFiles/load_data.dir/src/data_loading/data_preprocessor.cpp.o: CMakeFiles/load_data.dir/flags.make
+CMakeFiles/load_data.dir/src/data_loading/data_preprocessor.cpp.o: /home/nikita/projects/papers/src/data_loading/data_preprocessor.cpp
+CMakeFiles/load_data.dir/src/data_loading/data_preprocessor.cpp.o: CMakeFiles/load_data.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/load_data.dir/src/data_loading/data_preprocessor.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/load_data.dir/src/data_loading/data_preprocessor.cpp.o -MF CMakeFiles/load_data.dir/src/data_loading/data_preprocessor.cpp.o.d -o CMakeFiles/load_data.dir/src/data_loading/data_preprocessor.cpp.o -c /home/nikita/projects/papers/src/data_loading/data_preprocessor.cpp
+
+CMakeFiles/load_data.dir/src/data_loading/data_preprocessor.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/load_data.dir/src/data_loading/data_preprocessor.cpp.i"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/data_loading/data_preprocessor.cpp > CMakeFiles/load_data.dir/src/data_loading/data_preprocessor.cpp.i
+
+CMakeFiles/load_data.dir/src/data_loading/data_preprocessor.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/load_data.dir/src/data_loading/data_preprocessor.cpp.s"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/data_loading/data_preprocessor.cpp -o CMakeFiles/load_data.dir/src/data_loading/data_preprocessor.cpp.s
 
 CMakeFiles/load_data.dir/src/utils/logger.cpp.o: CMakeFiles/load_data.dir/flags.make
 CMakeFiles/load_data.dir/src/utils/logger.cpp.o: /home/nikita/projects/papers/src/utils/logger.cpp
 CMakeFiles/load_data.dir/src/utils/logger.cpp.o: CMakeFiles/load_data.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/load_data.dir/src/utils/logger.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/load_data.dir/src/utils/logger.cpp.o -MF CMakeFiles/load_data.dir/src/utils/logger.cpp.o.d -o CMakeFiles/load_data.dir/src/utils/logger.cpp.o -c /home/nikita/projects/papers/src/utils/logger.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/load_data.dir/src/utils/logger.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/load_data.dir/src/utils/logger.cpp.o -MF CMakeFiles/load_data.dir/src/utils/logger.cpp.o.d -o CMakeFiles/load_data.dir/src/utils/logger.cpp.o -c /home/nikita/projects/papers/src/utils/logger.cpp
 
 CMakeFiles/load_data.dir/src/utils/logger.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/load_data.dir/src/utils/logger.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/utils/logger.cpp > CMakeFiles/load_data.dir/src/utils/logger.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/utils/logger.cpp > CMakeFiles/load_data.dir/src/utils/logger.cpp.i
 
 CMakeFiles/load_data.dir/src/utils/logger.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/load_data.dir/src/utils/logger.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/utils/logger.cpp -o CMakeFiles/load_data.dir/src/utils/logger.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/utils/logger.cpp -o CMakeFiles/load_data.dir/src/utils/logger.cpp.s
 
 CMakeFiles/load_data.dir/src/step1/axes_selector.cpp.o: CMakeFiles/load_data.dir/flags.make
 CMakeFiles/load_data.dir/src/step1/axes_selector.cpp.o: /home/nikita/projects/papers/src/step1/axes_selector.cpp
 CMakeFiles/load_data.dir/src/step1/axes_selector.cpp.o: CMakeFiles/load_data.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/load_data.dir/src/step1/axes_selector.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/load_data.dir/src/step1/axes_selector.cpp.o -MF CMakeFiles/load_data.dir/src/step1/axes_selector.cpp.o.d -o CMakeFiles/load_data.dir/src/step1/axes_selector.cpp.o -c /home/nikita/projects/papers/src/step1/axes_selector.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/load_data.dir/src/step1/axes_selector.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/load_data.dir/src/step1/axes_selector.cpp.o -MF CMakeFiles/load_data.dir/src/step1/axes_selector.cpp.o.d -o CMakeFiles/load_data.dir/src/step1/axes_selector.cpp.o -c /home/nikita/projects/papers/src/step1/axes_selector.cpp
 
 CMakeFiles/load_data.dir/src/step1/axes_selector.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/load_data.dir/src/step1/axes_selector.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/step1/axes_selector.cpp > CMakeFiles/load_data.dir/src/step1/axes_selector.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/step1/axes_selector.cpp > CMakeFiles/load_data.dir/src/step1/axes_selector.cpp.i
 
 CMakeFiles/load_data.dir/src/step1/axes_selector.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/load_data.dir/src/step1/axes_selector.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/step1/axes_selector.cpp -o CMakeFiles/load_data.dir/src/step1/axes_selector.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/step1/axes_selector.cpp -o CMakeFiles/load_data.dir/src/step1/axes_selector.cpp.s
 
 CMakeFiles/load_data.dir/src/step1/clustering.cpp.o: CMakeFiles/load_data.dir/flags.make
 CMakeFiles/load_data.dir/src/step1/clustering.cpp.o: /home/nikita/projects/papers/src/step1/clustering.cpp
 CMakeFiles/load_data.dir/src/step1/clustering.cpp.o: CMakeFiles/load_data.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/load_data.dir/src/step1/clustering.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/load_data.dir/src/step1/clustering.cpp.o -MF CMakeFiles/load_data.dir/src/step1/clustering.cpp.o.d -o CMakeFiles/load_data.dir/src/step1/clustering.cpp.o -c /home/nikita/projects/papers/src/step1/clustering.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/load_data.dir/src/step1/clustering.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/load_data.dir/src/step1/clustering.cpp.o -MF CMakeFiles/load_data.dir/src/step1/clustering.cpp.o.d -o CMakeFiles/load_data.dir/src/step1/clustering.cpp.o -c /home/nikita/projects/papers/src/step1/clustering.cpp
 
 CMakeFiles/load_data.dir/src/step1/clustering.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/load_data.dir/src/step1/clustering.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/step1/clustering.cpp > CMakeFiles/load_data.dir/src/step1/clustering.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/step1/clustering.cpp > CMakeFiles/load_data.dir/src/step1/clustering.cpp.i
 
 CMakeFiles/load_data.dir/src/step1/clustering.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/load_data.dir/src/step1/clustering.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/step1/clustering.cpp -o CMakeFiles/load_data.dir/src/step1/clustering.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/step1/clustering.cpp -o CMakeFiles/load_data.dir/src/step1/clustering.cpp.s
 
 CMakeFiles/load_data.dir/src/step1/hierarchy_builder.cpp.o: CMakeFiles/load_data.dir/flags.make
 CMakeFiles/load_data.dir/src/step1/hierarchy_builder.cpp.o: /home/nikita/projects/papers/src/step1/hierarchy_builder.cpp
 CMakeFiles/load_data.dir/src/step1/hierarchy_builder.cpp.o: CMakeFiles/load_data.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/load_data.dir/src/step1/hierarchy_builder.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/load_data.dir/src/step1/hierarchy_builder.cpp.o -MF CMakeFiles/load_data.dir/src/step1/hierarchy_builder.cpp.o.d -o CMakeFiles/load_data.dir/src/step1/hierarchy_builder.cpp.o -c /home/nikita/projects/papers/src/step1/hierarchy_builder.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/load_data.dir/src/step1/hierarchy_builder.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/load_data.dir/src/step1/hierarchy_builder.cpp.o -MF CMakeFiles/load_data.dir/src/step1/hierarchy_builder.cpp.o.d -o CMakeFiles/load_data.dir/src/step1/hierarchy_builder.cpp.o -c /home/nikita/projects/papers/src/step1/hierarchy_builder.cpp
 
 CMakeFiles/load_data.dir/src/step1/hierarchy_builder.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/load_data.dir/src/step1/hierarchy_builder.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/step1/hierarchy_builder.cpp > CMakeFiles/load_data.dir/src/step1/hierarchy_builder.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/step1/hierarchy_builder.cpp > CMakeFiles/load_data.dir/src/step1/hierarchy_builder.cpp.i
 
 CMakeFiles/load_data.dir/src/step1/hierarchy_builder.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/load_data.dir/src/step1/hierarchy_builder.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/step1/hierarchy_builder.cpp -o CMakeFiles/load_data.dir/src/step1/hierarchy_builder.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/step1/hierarchy_builder.cpp -o CMakeFiles/load_data.dir/src/step1/hierarchy_builder.cpp.s
 
 CMakeFiles/load_data.dir/src/step1/step1_pipeline.cpp.o: CMakeFiles/load_data.dir/flags.make
 CMakeFiles/load_data.dir/src/step1/step1_pipeline.cpp.o: /home/nikita/projects/papers/src/step1/step1_pipeline.cpp
 CMakeFiles/load_data.dir/src/step1/step1_pipeline.cpp.o: CMakeFiles/load_data.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/load_data.dir/src/step1/step1_pipeline.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/load_data.dir/src/step1/step1_pipeline.cpp.o -MF CMakeFiles/load_data.dir/src/step1/step1_pipeline.cpp.o.d -o CMakeFiles/load_data.dir/src/step1/step1_pipeline.cpp.o -c /home/nikita/projects/papers/src/step1/step1_pipeline.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/load_data.dir/src/step1/step1_pipeline.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/load_data.dir/src/step1/step1_pipeline.cpp.o -MF CMakeFiles/load_data.dir/src/step1/step1_pipeline.cpp.o.d -o CMakeFiles/load_data.dir/src/step1/step1_pipeline.cpp.o -c /home/nikita/projects/papers/src/step1/step1_pipeline.cpp
 
 CMakeFiles/load_data.dir/src/step1/step1_pipeline.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/load_data.dir/src/step1/step1_pipeline.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/step1/step1_pipeline.cpp > CMakeFiles/load_data.dir/src/step1/step1_pipeline.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/nikita/projects/papers/src/step1/step1_pipeline.cpp > CMakeFiles/load_data.dir/src/step1/step1_pipeline.cpp.i
 
 CMakeFiles/load_data.dir/src/step1/step1_pipeline.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/load_data.dir/src/step1/step1_pipeline.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/step1/step1_pipeline.cpp -o CMakeFiles/load_data.dir/src/step1/step1_pipeline.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/nikita/projects/papers/src/step1/step1_pipeline.cpp -o CMakeFiles/load_data.dir/src/step1/step1_pipeline.cpp.s
 
 # Object files for target load_data
 load_data_OBJECTS = \
@@ -216,6 +244,8 @@ load_data_OBJECTS = \
 "CMakeFiles/load_data.dir/src/data_loading/config_parser.cpp.o" \
 "CMakeFiles/load_data.dir/src/data_loading/json_parser.cpp.o" \
 "CMakeFiles/load_data.dir/src/data_loading/data_validator.cpp.o" \
+"CMakeFiles/load_data.dir/src/data_loading/outlier_remover.cpp.o" \
+"CMakeFiles/load_data.dir/src/data_loading/data_preprocessor.cpp.o" \
 "CMakeFiles/load_data.dir/src/utils/logger.cpp.o" \
 "CMakeFiles/load_data.dir/src/step1/axes_selector.cpp.o" \
 "CMakeFiles/load_data.dir/src/step1/clustering.cpp.o" \
@@ -230,6 +260,8 @@ load_data: CMakeFiles/load_data.dir/src/data_loading/input_data_loader.cpp.o
 load_data: CMakeFiles/load_data.dir/src/data_loading/config_parser.cpp.o
 load_data: CMakeFiles/load_data.dir/src/data_loading/json_parser.cpp.o
 load_data: CMakeFiles/load_data.dir/src/data_loading/data_validator.cpp.o
+load_data: CMakeFiles/load_data.dir/src/data_loading/outlier_remover.cpp.o
+load_data: CMakeFiles/load_data.dir/src/data_loading/data_preprocessor.cpp.o
 load_data: CMakeFiles/load_data.dir/src/utils/logger.cpp.o
 load_data: CMakeFiles/load_data.dir/src/step1/axes_selector.cpp.o
 load_data: CMakeFiles/load_data.dir/src/step1/clustering.cpp.o
@@ -237,7 +269,7 @@ load_data: CMakeFiles/load_data.dir/src/step1/hierarchy_builder.cpp.o
 load_data: CMakeFiles/load_data.dir/src/step1/step1_pipeline.cpp.o
 load_data: CMakeFiles/load_data.dir/build.make
 load_data: CMakeFiles/load_data.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Linking CXX executable load_data"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/nikita/projects/papers/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Linking CXX executable load_data"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/load_data.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

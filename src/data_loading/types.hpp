@@ -96,6 +96,17 @@ struct Step1Config {
     bool axes_validation = true;
     float axes_validation_tolerance = 1e-6f;
     int random_seed = 42;  // seed для инициализации случайных чисел
+    
+    // Конфигурация препроцессинга (Шаг 1.1)
+    bool enable_preprocessing = true;
+    bool enable_validation = true;       // Валидация данных (1.1.1)
+    bool enable_outlier_removal = true;  // Удаление выбросов (1.1.2)
+    std::string outlier_method = "iqr"; // "iqr", "zscore", "lof"
+    double outlier_multiplier = 1.5;     // Множитель IQR (по умолчанию 1.5)
+    double zscore_threshold = 3.0;       // Порог Z-score
+    int lof_k = 5;                       // Параметр K для LOF
+    double lof_threshold = 1.5;           // Порог LOF
+    bool strict_preprocessing = false;   // Strict mode для препроцессинга
 };
 
 /**
